@@ -1,6 +1,6 @@
 # AI Company Radar — latest collection
 
-Generated: 2026-12-02T04:44:02+00:00
+Generated: 2026-12-03T09:14:02+00:00
 
 Companies: 16; successful sources this run: 49; failed sources: 2.
 
@@ -14,7 +14,7 @@ Download `index.html` and open it locally for the searchable dashboard. Full-tex
 | [DeepSeek](https://www.deepseek.com/) | evidence_available | 4 |
 | [ElevenLabs](https://elevenlabs.io/) | evidence_available | 4 |
 | [Fireworks AI](https://fireworks.ai/) | evidence_available | 3 |
-| [Groq](https://groq.com/) | evidence_available | 3 |
+| [Groq](https://groq.com/) | evidence_available | 4 |
 | [Hugging Face](https://huggingface.co/) | evidence_available | 4 |
 | [MiniMax](https://www.minimax.io/) | evidence_available | 4 |
 | [Mistral AI](https://mistral.ai/) | evidence_available | 4 |
