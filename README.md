@@ -1,6 +1,6 @@
 # AI Company Radar — latest collection
 
-Generated: 2026-12-06T16:29:12+00:00
+Generated: 2026-12-07T20:54:57+00:00
 
 Companies: 16; successful sources this run: 49; failed sources: 2.
 
@@ -10,7 +10,7 @@ Download `index.html` and open it locally for the searchable dashboard. Full-tex
 |---|---|---:|
 | [Anthropic](https://www.anthropic.com/) | evidence_available | 3 |
 | [Cerebras](https://www.cerebras.ai/) | evidence_available | 5 |
-| [Cohere](https://cohere.com/) | evidence_available | 5 |
+| [Cohere](https://cohere.com/) | evidence_available | 6 |
 | [DeepSeek](https://www.deepseek.com/) | evidence_available | 4 |
 | [ElevenLabs](https://elevenlabs.io/) | evidence_available | 4 |
 | [Fireworks AI](https://fireworks.ai/) | evidence_available | 3 |
@@ -22,5 +22,5 @@ Download `index.html` and open it locally for the searchable dashboard. Full-tex
 | [OpenAI](https://openai.com/) | evidence_available | 3 |
 | [Perplexity](https://www.perplexity.ai/) | no_evidence | 0 |
 | [Runway](https://runwayml.com/) | evidence_available | 1 |
-| [Together AI](https://www.together.ai/) | evidence_available | 4 |
+| [Together AI](https://www.together.ai/) | evidence_available | 6 |
 | [Z.ai](https://z.ai/) | evidence_available | 2 |
