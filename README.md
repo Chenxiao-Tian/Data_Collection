@@ -1,6 +1,6 @@
 # AI Company Radar — latest collection
 
-Generated: 2026-12-11T00:23:58+00:00
+Generated: 2026-12-12T00:39:43+00:00
 
 Companies: 16; successful sources this run: 49; failed sources: 2.
 
@@ -9,7 +9,7 @@ Download `index.html` and open it locally for the searchable dashboard. Full-tex
 | Company | Evidence state | Sources |
 |---|---|---:|
 | [Anthropic](https://www.anthropic.com/) | evidence_available | 3 |
-| [Cerebras](https://www.cerebras.ai/) | evidence_available | 5 |
+| [Cerebras](https://www.cerebras.ai/) | evidence_available | 6 |
 | [Cohere](https://cohere.com/) | evidence_available | 6 |
 | [DeepSeek](https://www.deepseek.com/) | evidence_available | 4 |
 | [ElevenLabs](https://elevenlabs.io/) | evidence_available | 4 |
