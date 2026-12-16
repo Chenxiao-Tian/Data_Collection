@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:01:26+00:00",
+  "generated_at": "2026-12-16T18:08:38+00:00",
   "schema_version": 1,
   "companies": [
     {
@@ -22,7 +22,7 @@
                 "url": "https://www.anthropic.com/news/announcements",
                 "quote": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:22+00:00",
+                "checked_at": "2026-12-16T18:07:34+00:00",
                 "stale": false
               },
               {
@@ -30,7 +30,7 @@
                 "url": "https://www.anthropic.com/news",
                 "quote": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:21+00:00",
+                "checked_at": "2026-12-16T18:07:33+00:00",
                 "stale": false
               }
             ],
@@ -48,7 +48,7 @@
                 "url": "https://www.anthropic.com/",
                 "quote": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:20+00:00",
+                "checked_at": "2026-12-16T18:07:32+00:00",
                 "stale": false
               }
             ],
@@ -66,7 +66,7 @@
                 "url": "https://www.anthropic.com/",
                 "quote": "Anthropic PBC",
                 "method": "jsonld:legalName",
-                "checked_at": "2026-12-16T03:00:20+00:00",
+                "checked_at": "2026-12-16T18:07:32+00:00",
                 "stale": false
               }
             ],
@@ -83,12 +83,12 @@
           "title": "Announcements \\ Anthropic",
           "kind": "official",
           "publisher": "anthropic",
-          "content_hash": "6575306983d09b0ff3d43075",
+          "content_hash": "8d502688ec6a4f57f5810986",
           "first_seen": "2026-11-16T02:41:39+00:00",
-          "changed_at": "2026-12-12T00:38:43+00:00",
-          "checked_at": "2026-12-16T03:00:22+00:00",
+          "changed_at": "2026-12-16T18:07:34+00:00",
+          "checked_at": "2026-12-16T18:07:34+00:00",
           "published_at": null,
-          "excerpt": "Announcements \\ Anthropic\nAnthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\nNews Research Policy Commitments\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two",
+          "excerpt": "Announcements \\ Anthropic\nAnthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\nNews Research Policy Commitments\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand th",
           "stale": false
         },
         {
@@ -97,10 +97,10 @@
           "title": "Newsroom \\ Anthropic",
           "kind": "official",
           "publisher": "anthropic",
-          "content_hash": "59de620dfa482006d21b8418",
+          "content_hash": "ebd4681b62ca65691704f107",
           "first_seen": "2026-11-16T02:41:38+00:00",
-          "changed_at": "2026-12-16T03:00:21+00:00",
-          "checked_at": "2026-12-16T03:00:21+00:00",
+          "changed_at": "2026-12-16T18:07:33+00:00",
+          "checked_at": "2026-12-16T18:07:33+00:00",
           "published_at": null,
           "excerpt": "Newsroom \\ Anthropic\nAnthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\nNews Research Policy Commitments\nLatest news December 16, 2026\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models",
           "stale": false
@@ -114,13 +114,13 @@
           "content_hash": "c17dbfbaac9b15575d6dfdbd",
           "first_seen": "2026-11-16T02:41:37+00:00",
           "changed_at": "2026-12-12T00:38:41+00:00",
-          "checked_at": "2026-12-16T03:00:20+00:00",
+          "checked_at": "2026-12-16T18:07:32+00:00",
           "published_at": null,
           "excerpt": "Home \\ Anthropic\nAnthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\nNews Research Policy Commitments\nAI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic",
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:22+00:00",
+      "last_checked": "2026-12-16T18:07:34+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "founded_date",
@@ -150,7 +150,7 @@
                 "url": "https://www.wikidata.org/wiki/Q66604886",
                 "quote": "+2016-00-00T00:00:00Z",
                 "method": "wikidata:P571",
-                "checked_at": "2026-12-16T03:00:55+00:00",
+                "checked_at": "2026-12-16T18:08:06+00:00",
                 "stale": false
               }
             ],
@@ -168,7 +168,7 @@
                 "url": "https://www.cerebras.ai/company",
                 "quote": "Learn about Cerebras, the AI compute company behind wafer-scale processors and high-speed inference, including its history, leaders, milestones, and investors.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:54+00:00",
+                "checked_at": "2026-12-16T18:08:05+00:00",
                 "stale": false
               }
             ],
@@ -184,7 +184,7 @@
                 "url": "https://www.cerebras.ai/blog/inkling-2",
                 "quote": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:53+00:00",
+                "checked_at": "2026-12-16T18:08:04+00:00",
                 "stale": false
               }
             ],
@@ -234,7 +234,7 @@
                 "url": "https://www.cerebras.ai/",
                 "quote": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:52+00:00",
+                "checked_at": "2026-12-16T18:08:03+00:00",
                 "stale": false
               }
             ],
@@ -254,7 +254,7 @@
           "content_hash": "9b92e98c215a9e3b90003bd9",
           "first_seen": "2026-11-16T02:42:13+00:00",
           "changed_at": "2026-11-16T02:42:13+00:00",
-          "checked_at": "2026-12-16T03:00:55+00:00",
+          "checked_at": "2026-12-16T18:08:06+00:00",
           "published_at": null,
           "excerpt": "Cerebras\nbusiness\nFounded: 2016",
           "stale": false
@@ -268,7 +268,7 @@
           "content_hash": "582edb7c400bf9a753f1714c",
           "first_seen": "2026-11-16T02:42:12+00:00",
           "changed_at": "2026-12-12T00:39:16+00:00",
-          "checked_at": "2026-12-16T03:00:54+00:00",
+          "checked_at": "2026-12-16T18:08:05+00:00",
           "published_at": null,
           "excerpt": "About Cerebras | AI Inference and Wafer-Scale Computing\nLearn about Cerebras, the AI compute company behind wafer-scale processors and high-speed inference, including its history, leaders, milestones, and investors.\nAbout Cerebras | AI Inference and Wafer-Scale Computing\nInkling ",
           "stale": false
@@ -282,7 +282,7 @@
           "content_hash": "b29f351ba5446d641d5b3e5f",
           "first_seen": "2026-12-12T00:39:15+00:00",
           "changed_at": "2026-12-12T00:39:15+00:00",
-          "checked_at": "2026-12-16T03:00:53+00:00",
+          "checked_at": "2026-12-16T18:08:04+00:00",
           "published_at": null,
           "excerpt": "Cerebras\nCerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.\nInkling 2 Small from Thinking Machine Lab launches on Cerebras at 2,000 tokens per second >>\nInkling 2 Small launches on Cerebras at u",
           "stale": false
@@ -293,10 +293,10 @@
           "title": "Cerebras",
           "kind": "official",
           "publisher": "cerebras",
-          "content_hash": "9de9114d187e6b778e9ae62b",
+          "content_hash": "b688615818d23072efeb205c",
           "first_seen": "2026-11-16T02:42:11+00:00",
-          "changed_at": "2026-12-15T03:51:44+00:00",
-          "checked_at": "2026-12-16T03:00:52+00:00",
+          "changed_at": "2026-12-16T18:08:03+00:00",
+          "checked_at": "2026-12-16T18:08:03+00:00",
           "published_at": null,
           "excerpt": "Cerebras\nCerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.\nInkling 2 Small from Thinking Machine Lab launches on Cerebras at 2,000 tokens per second >>\nPerformance comparisons are based on thir",
           "stale": false
@@ -330,7 +330,7 @@
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:55+00:00",
+      "last_checked": "2026-12-16T18:08:06+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -361,7 +361,7 @@
                 "url": "https://www.wikidata.org/wiki/Q110363143",
                 "quote": "+2019-00-00T00:00:00Z",
                 "method": "wikidata:P571",
-                "checked_at": "2026-12-16T03:00:33+00:00",
+                "checked_at": "2026-12-16T18:07:44+00:00",
                 "stale": false
               },
               {
@@ -369,7 +369,7 @@
                 "url": "https://cohere.com/blog",
                 "quote": "2019",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:00:31+00:00",
+                "checked_at": "2026-12-16T18:07:43+00:00",
                 "stale": false
               },
               {
@@ -377,7 +377,7 @@
                 "url": "https://cohere.com/blog/transcribe-2",
                 "quote": "2019",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:00:30+00:00",
+                "checked_at": "2026-12-16T18:07:41+00:00",
                 "stale": false
               },
               {
@@ -385,7 +385,7 @@
                 "url": "https://cohere.com/",
                 "quote": "2019",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:00:29+00:00",
+                "checked_at": "2026-12-16T18:07:40+00:00",
                 "stale": false
               },
               {
@@ -419,7 +419,7 @@
                 "url": "https://cohere.com/blog",
                 "quote": "Explore our collection of insightful blog posts covering a diverse range of generative AI topics. Our articles offer in-depth analyses, expert opinions, and practical advice to inform and inspire.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:31+00:00",
+                "checked_at": "2026-12-16T18:07:43+00:00",
                 "stale": false
               }
             ],
@@ -435,7 +435,7 @@
                 "url": "https://cohere.com/blog/transcribe-2",
                 "quote": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:30+00:00",
+                "checked_at": "2026-12-16T18:07:41+00:00",
                 "stale": false
               }
             ],
@@ -485,7 +485,7 @@
                 "url": "https://cohere.com/",
                 "quote": "Cohere builds powerful models and AI solutions enabling enterprises to automate processes, empower employees, and turn fragmented data into actionable insights.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:29+00:00",
+                "checked_at": "2026-12-16T18:07:40+00:00",
                 "stale": false
               }
             ],
@@ -505,7 +505,7 @@
           "content_hash": "851fcf174d0e4f1f1bf4d7e1",
           "first_seen": "2026-11-16T02:41:49+00:00",
           "changed_at": "2026-11-16T02:41:49+00:00",
-          "checked_at": "2026-12-16T03:00:33+00:00",
+          "checked_at": "2026-12-16T18:07:44+00:00",
           "published_at": null,
           "excerpt": "Cohere\nCanadian artificial intelligence company building foundational models\nFounded: 2019",
           "stale": false
@@ -516,10 +516,10 @@
           "title": "The Cohere Blog",
           "kind": "official",
           "publisher": "cohere",
-          "content_hash": "9ed353ebb409f91ed366e7e9",
+          "content_hash": "cb8b7bdc56e0ad049fbd1f30",
           "first_seen": "2026-11-16T02:41:48+00:00",
-          "changed_at": "2026-12-16T03:00:31+00:00",
-          "checked_at": "2026-12-16T03:00:31+00:00",
+          "changed_at": "2026-12-16T18:07:43+00:00",
+          "checked_at": "2026-12-16T18:07:43+00:00",
           "published_at": null,
           "excerpt": "The Cohere Blog\nExplore our collection of insightful blog posts covering a diverse range of generative AI topics. Our articles offer in-depth analyses, expert opinions, and practical advice to inform and inspire.\nTranscribe 2 is here: the most accurate open-weight speech recognit",
           "stale": false
@@ -530,10 +530,10 @@
           "title": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere",
           "kind": "official",
           "publisher": "cohere",
-          "content_hash": "67b3ae9788a1ea19c8ceb879",
+          "content_hash": "316d61538cc1b1ca5fb427cc",
           "first_seen": "2026-12-07T20:53:17+00:00",
-          "changed_at": "2026-12-16T03:00:30+00:00",
-          "checked_at": "2026-12-16T03:00:30+00:00",
+          "changed_at": "2026-12-16T18:07:41+00:00",
+          "checked_at": "2026-12-16T18:07:41+00:00",
           "published_at": null,
           "excerpt": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere\nCohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.\nCohere Transcribe 2: Open-Weight Speech Recognition",
           "stale": false
@@ -547,7 +547,7 @@
           "content_hash": "b7b685c625812c9e54559f59",
           "first_seen": "2026-11-16T02:41:46+00:00",
           "changed_at": "2026-12-07T20:53:16+00:00",
-          "checked_at": "2026-12-16T03:00:29+00:00",
+          "checked_at": "2026-12-16T18:07:40+00:00",
           "published_at": null,
           "excerpt": "Enterprise AI: Private, Secure, Customizable | Cohere\nCohere builds powerful models and AI solutions enabling enterprises to automate processes, empower employees, and turn fragmented data into actionable insights.\nEnterprise AI: Private, Secure, Customizable | Cohere\nTranscribe ",
           "stale": false
@@ -581,7 +581,7 @@
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:33+00:00",
+      "last_checked": "2026-12-16T18:07:44+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -612,7 +612,7 @@
                 "url": "https://www.wikidata.org/wiki/Q131577453",
                 "quote": "+2023-05-00T00:00:00Z",
                 "method": "wikidata:P571",
-                "checked_at": "2026-12-16T03:01:06+00:00",
+                "checked_at": "2026-12-16T18:08:17+00:00",
                 "stale": false
               }
             ],
@@ -630,7 +630,7 @@
                 "url": "https://www.deepseek.com/news/v4-preview/",
                 "quote": "DeepSeek 全新系列模型 V4 预览版正式上线并同步开源，拥有百万字超长上下文。",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:05+00:00",
+                "checked_at": "2026-12-16T18:08:16+00:00",
                 "stale": false
               }
             ],
@@ -646,7 +646,7 @@
                 "url": "https://www.deepseek.com/news/deepseek-v4-1-flash/",
                 "quote": "DeepSeek V4.1 Flash 正式发布，具备原生多模态视觉理解能力。全新非对称模型结构，能力更强、速度更快、成本更低。",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:04+00:00",
+                "checked_at": "2026-12-16T18:08:15+00:00",
                 "stale": false
               }
             ],
@@ -664,7 +664,7 @@
                 "url": "https://www.deepseek.com/",
                 "quote": "深度求索（DeepSeek），探索未至之境。专注于研究世界领先的通用人工智能底层模型与技术，开源 DeepSeek-V4、DeepSeek-R1 等前沿大模型。和 DeepSeek AI 对话，轻松接入 API。",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:03+00:00",
+                "checked_at": "2026-12-16T18:08:14+00:00",
                 "stale": false
               }
             ],
@@ -684,7 +684,7 @@
           "content_hash": "7e0692c15771e8dee1b288b9",
           "first_seen": "2026-11-16T02:42:25+00:00",
           "changed_at": "2026-11-16T02:42:25+00:00",
-          "checked_at": "2026-12-16T03:01:06+00:00",
+          "checked_at": "2026-12-16T18:08:17+00:00",
           "published_at": null,
           "excerpt": "DeepSeek\nChinese artificial intelligence company\nFounded: 2023-05",
           "stale": false
@@ -698,7 +698,7 @@
           "content_hash": "ecac3a55f5669addc60f4081",
           "first_seen": "2026-11-16T02:42:23+00:00",
           "changed_at": "2026-11-16T02:46:03+00:00",
-          "checked_at": "2026-12-16T03:01:05+00:00",
+          "checked_at": "2026-12-16T18:08:16+00:00",
           "published_at": "2026-04-24",
           "excerpt": "DeepSeek | DeepSeek-V4 预览版：迈入百万上下文普惠时代\nDeepSeek 全新系列模型 V4 预览版正式上线并同步开源，拥有百万字超长上下文。\nDeepSeek | DeepSeek-V4 预览版：迈入百万上下文普惠时代\nDeepSeek 网页版 DeepSeek Harness API 开放平台 API 文档 DeepSeek 应用下载 加入我们\nDeepSeek-V4 预览版：迈入百万上下文普惠时代\n今天，我们全新系列模型 DeepSeek-V4 的预览版本正式上线并同步开源。\nDeepSeek-V4 拥有百万字超长上下文，在 ",
           "stale": false
@@ -712,7 +712,7 @@
           "content_hash": "c315dfc31c6080abbc1a9cdd",
           "first_seen": "2026-11-16T02:42:22+00:00",
           "changed_at": "2026-11-16T02:46:02+00:00",
-          "checked_at": "2026-12-16T03:01:04+00:00",
+          "checked_at": "2026-12-16T18:08:15+00:00",
           "published_at": "2026-09-10",
           "excerpt": "DeepSeek | DeepSeek V4.1 Flash：更强、更快、更普惠\nDeepSeek V4.1 Flash 正式发布，具备原生多模态视觉理解能力。全新非对称模型结构，能力更强、速度更快、成本更低。\nDeepSeek | DeepSeek V4.1 Flash：更强、更快、更普惠\nDeepSeek 网页版 DeepSeek Harness API 开放平台 API 文档 DeepSeek 应用下载 加入我们\nDeepSeek V4.1 Flash：更强、更快、更普惠\n今天，我们正式发布 DeepSeek V4.1 Flash 模型。这是我们全",
           "stale": false
@@ -726,13 +726,13 @@
           "content_hash": "8fb81e555cd1706cab7520ef",
           "first_seen": "2026-11-16T02:42:22+00:00",
           "changed_at": "2026-12-15T03:51:55+00:00",
-          "checked_at": "2026-12-16T03:01:03+00:00",
+          "checked_at": "2026-12-16T18:08:14+00:00",
           "published_at": null,
           "excerpt": "DeepSeek | 深度求索\n深度求索（DeepSeek），探索未至之境。专注于研究世界领先的通用人工智能底层模型与技术，开源 DeepSeek-V4、DeepSeek-R1 等前沿大模型。和 DeepSeek AI 对话，轻松接入 API。\nDeepSeek 网页版 DeepSeek Harness API 开放平台 API 文档 DeepSeek 应用下载 加入我们\nDeepSeek V4.1 Flash 现已更新至 V4.1-Flash-1214 版本，Agent 能力全面提升，强化长程复杂任务执行能力，欢迎测试和反馈\n和 DeepSeek 对话",
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:01:06+00:00",
+      "last_checked": "2026-12-16T18:08:17+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -762,7 +762,7 @@
                 "url": "https://www.wikidata.org/wiki/Q116798355",
                 "quote": "+2022-00-00T00:00:00Z",
                 "method": "wikidata:P571",
-                "checked_at": "2026-12-16T03:01:01+00:00",
+                "checked_at": "2026-12-16T18:08:13+00:00",
                 "stale": false
               },
               {
@@ -770,7 +770,7 @@
                 "url": "https://elevenlabs.io/blog/kpn-mobiel-ai",
                 "quote": "2022",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:01:00+00:00",
+                "checked_at": "2026-12-16T18:08:12+00:00",
                 "stale": false
               },
               {
@@ -778,7 +778,7 @@
                 "url": "https://elevenlabs.io/blog/twilio-conversation-relay",
                 "quote": "2022",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:00:59+00:00",
+                "checked_at": "2026-12-16T18:08:11+00:00",
                 "stale": false
               },
               {
@@ -786,7 +786,7 @@
                 "url": "https://elevenlabs.io/",
                 "quote": "2022",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:00:58+00:00",
+                "checked_at": "2026-12-16T18:08:10+00:00",
                 "stale": false
               }
             ],
@@ -804,7 +804,7 @@
                 "url": "https://elevenlabs.io/blog/kpn-mobiel-ai",
                 "quote": "KPN partnered with ElevenLabs to build Mobiel AI, an AI assistant inside KPN's business mobile plans that helps Dutch entrepreneurs manage every call.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:00+00:00",
+                "checked_at": "2026-12-16T18:08:12+00:00",
                 "stale": false
               }
             ],
@@ -820,7 +820,7 @@
                 "url": "https://elevenlabs.io/blog/twilio-conversation-relay",
                 "quote": "Create conversational AI voice interactions directly from the Twilio CPaaS platform",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:59+00:00",
+                "checked_at": "2026-12-16T18:08:11+00:00",
                 "stale": false
               }
             ],
@@ -838,7 +838,7 @@
                 "url": "https://elevenlabs.io/",
                 "quote": "Create lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:58+00:00",
+                "checked_at": "2026-12-16T18:08:10+00:00",
                 "stale": false
               }
             ],
@@ -858,7 +858,7 @@
           "content_hash": "2e90ef5c262c0792ec9bb303",
           "first_seen": "2026-11-16T02:42:20+00:00",
           "changed_at": "2026-11-23T19:21:51+00:00",
-          "checked_at": "2026-12-16T03:01:01+00:00",
+          "checked_at": "2026-12-16T18:08:13+00:00",
           "published_at": null,
           "excerpt": "ElevenLabs\nAI voice technology company specializing in Speech to Text and Text to Speech.\nFounded: 2022",
           "stale": false
@@ -872,7 +872,7 @@
           "content_hash": "0e1366fc6cd1c33cc1abfc8f",
           "first_seen": "2026-11-16T02:42:19+00:00",
           "changed_at": "2026-12-04T16:07:19+00:00",
-          "checked_at": "2026-12-16T03:01:00+00:00",
+          "checked_at": "2026-12-16T18:08:12+00:00",
           "published_at": null,
           "excerpt": "How KPN And ElevenLabs Serve Entrepreneurs With Mobiel AI\nKPN partnered with ElevenLabs to build Mobiel AI, an AI assistant inside KPN's business mobile plans that helps Dutch entrepreneurs manage every call.\nHow KPN And ElevenLabs Serve Entrepreneurs With Mobiel AI\nIntroducing E",
           "stale": false
@@ -886,7 +886,7 @@
           "content_hash": "1b1cfaacf9e9bf86638d35c1",
           "first_seen": "2026-11-16T02:42:18+00:00",
           "changed_at": "2026-12-12T00:39:21+00:00",
-          "checked_at": "2026-12-16T03:00:59+00:00",
+          "checked_at": "2026-12-16T18:08:11+00:00",
           "published_at": null,
           "excerpt": "Twilio Integrates ElevenLabs’ AI Voices Into ConversationRelay For More Natural Customer Interactions\nCreate conversational AI voice interactions directly from the Twilio CPaaS platform\nTwilio Integrates ElevenLabs’ AI Voices Into ConversationRelay For More Natural Customer Inter",
           "stale": false
@@ -897,16 +897,16 @@
           "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
           "kind": "official",
           "publisher": "elevenlabs",
-          "content_hash": "6e27c3989bf6b23387d8d34b",
+          "content_hash": "5fa143132056605f8724c2a0",
           "first_seen": "2026-11-16T02:42:17+00:00",
-          "changed_at": "2026-12-15T03:51:50+00:00",
-          "checked_at": "2026-12-16T03:00:58+00:00",
+          "changed_at": "2026-12-16T18:08:10+00:00",
+          "checked_at": "2026-12-16T18:08:10+00:00",
           "published_at": null,
           "excerpt": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs\nCreate lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs.\nFree AI Voice Generator & Voice Agents Platform | ElevenLabs\nFirst month fo",
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:01:01+00:00",
+      "last_checked": "2026-12-16T18:08:13+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -929,14 +929,14 @@
       "facts": {
         "page_description": [
           {
-            "value": "Get specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.",
+            "value": "Inkling 2 Small and GLM-5.3-Flash are free to train on Fireworks through January 7. Follow along with our GLM-5.3-Flash experiment using the cookbook and Fireworks training skills for your coding agent.",
             "evidence": [
               {
-                "document_id": "bebd83b8f170a51ee9b95e66",
-                "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
-                "quote": "Get specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.",
+                "document_id": "6d815ebd05b0dd6593e7bb30",
+                "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+                "quote": "Inkling 2 Small and GLM-5.3-Flash are free to train on Fireworks through January 7. Follow along with our GLM-5.3-Flash experiment using the cookbook and Fireworks training skills for your coding agent.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:46+00:00",
+                "checked_at": "2026-12-16T18:07:57+00:00",
                 "stale": false
               }
             ],
@@ -945,14 +945,14 @@
             "fresh_publisher_groups": 1
           },
           {
-            "value": "Inkling 2 Small and GLM-5.3-Flash are free to train on Fireworks through January 7. Follow along with our GLM-5.3-Flash experiment using the cookbook and Fireworks training skills for your coding agent.",
+            "value": "Get specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.",
             "evidence": [
               {
-                "document_id": "6d815ebd05b0dd6593e7bb30",
-                "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
-                "quote": "Inkling 2 Small and GLM-5.3-Flash are free to train on Fireworks through January 7. Follow along with our GLM-5.3-Flash experiment using the cookbook and Fireworks training skills for your coding agent.",
+                "document_id": "bebd83b8f170a51ee9b95e66",
+                "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
+                "quote": "Get specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:46+00:00",
+                "checked_at": "2026-12-16T18:07:56+00:00",
                 "stale": false
               }
             ],
@@ -982,19 +982,11 @@
             "value": "Fireworks AI, Inc.",
             "evidence": [
               {
-                "document_id": "bebd83b8f170a51ee9b95e66",
-                "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
-                "quote": "Fireworks AI, Inc.",
-                "method": "jsonld:legalName",
-                "checked_at": "2026-12-16T03:00:46+00:00",
-                "stale": false
-              },
-              {
                 "document_id": "6d815ebd05b0dd6593e7bb30",
                 "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
                 "quote": "Fireworks AI, Inc.",
                 "method": "jsonld:legalName",
-                "checked_at": "2026-12-16T03:00:46+00:00",
+                "checked_at": "2026-12-16T18:07:57+00:00",
                 "stale": false
               },
               {
@@ -1002,7 +994,15 @@
                 "url": "https://fireworks.ai/",
                 "quote": "Fireworks AI, Inc.",
                 "method": "jsonld:legalName",
-                "checked_at": "2026-12-16T03:00:45+00:00",
+                "checked_at": "2026-12-16T18:07:56+00:00",
+                "stale": false
+              },
+              {
+                "document_id": "bebd83b8f170a51ee9b95e66",
+                "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
+                "quote": "Fireworks AI, Inc.",
+                "method": "jsonld:legalName",
+                "checked_at": "2026-12-16T18:07:56+00:00",
                 "stale": false
               },
               {
@@ -1036,7 +1036,7 @@
                 "url": "https://fireworks.ai/",
                 "quote": "Fireworks’ state of the art training and inference platform take you beyond the frontier, transforming open models into your specialized intelligence.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:45+00:00",
+                "checked_at": "2026-12-16T18:07:56+00:00",
                 "stale": false
               }
             ],
@@ -1048,20 +1048,6 @@
       },
       "sources": [
         {
-          "id": "bebd83b8f170a51ee9b95e66",
-          "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
-          "title": "No-GPU: Train and serve your own models, pay per token",
-          "kind": "official",
-          "publisher": "fireworks",
-          "content_hash": "3b66e3fc579db2b769209ce2",
-          "first_seen": "2026-12-11T00:23:20+00:00",
-          "changed_at": "2026-12-16T03:00:46+00:00",
-          "checked_at": "2026-12-16T03:00:46+00:00",
-          "published_at": null,
-          "excerpt": "No-GPU: Train and serve your own models, pay per token\nGet specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.\nNo-GPU: Trai",
-          "stale": false
-        },
-        {
           "id": "6d815ebd05b0dd6593e7bb30",
           "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
           "title": "Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale",
@@ -1070,7 +1056,7 @@
           "content_hash": "8172344b2973314a50bc7ba5",
           "first_seen": "2026-12-11T00:23:21+00:00",
           "changed_at": "2026-12-16T03:00:46+00:00",
-          "checked_at": "2026-12-16T03:00:46+00:00",
+          "checked_at": "2026-12-16T18:07:57+00:00",
           "published_at": null,
           "excerpt": "Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale\nInkling 2 Small and GLM-5.3-Flash are free to train on Fireworks through January 7. Follow along with our GLM-5.3-Flash experiment using the cookbook and Fireworks training skills for your coding agen",
           "stale": false
@@ -1084,9 +1070,23 @@
           "content_hash": "65a5c915eccedf8b76f7b060",
           "first_seen": "2026-11-16T02:42:02+00:00",
           "changed_at": "2026-12-15T03:51:36+00:00",
-          "checked_at": "2026-12-16T03:00:45+00:00",
+          "checked_at": "2026-12-16T18:07:56+00:00",
           "published_at": null,
           "excerpt": "Own your specialized intelligence | Fireworks\nFireworks’ state of the art training and inference platform take you beyond the frontier, transforming open models into your specialized intelligence.\nOwn your specialized intelligence | Fireworks\nThe right model for every task. Try N",
+          "stale": false
+        },
+        {
+          "id": "bebd83b8f170a51ee9b95e66",
+          "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
+          "title": "No-GPU: Train and serve your own models, pay per token",
+          "kind": "official",
+          "publisher": "fireworks",
+          "content_hash": "3b66e3fc579db2b769209ce2",
+          "first_seen": "2026-12-11T00:23:20+00:00",
+          "changed_at": "2026-12-16T03:00:46+00:00",
+          "checked_at": "2026-12-16T18:07:56+00:00",
+          "published_at": null,
+          "excerpt": "No-GPU: Train and serve your own models, pay per token\nGet specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.\nNo-GPU: Trai",
           "stale": false
         },
         {
@@ -1118,7 +1118,7 @@
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:46+00:00",
+      "last_checked": "2026-12-16T18:07:57+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "founded_date",
@@ -1149,7 +1149,7 @@
                 "url": "https://groq.com/blog",
                 "quote": "Groq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on Groq every week.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:50+00:00",
+                "checked_at": "2026-12-16T18:08:01+00:00",
                 "stale": false
               },
               {
@@ -1157,7 +1157,7 @@
                 "url": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud",
                 "quote": "Groq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on Groq every week.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:49+00:00",
+                "checked_at": "2026-12-16T18:08:00+00:00",
                 "stale": false
               }
             ],
@@ -1191,7 +1191,7 @@
                 "url": "https://groq.com/",
                 "quote": "Groq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on Groq every week.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:48+00:00",
+                "checked_at": "2026-12-16T18:07:59+00:00",
                 "stale": false
               }
             ],
@@ -1211,7 +1211,7 @@
           "content_hash": "0b6273968379d9aa0174b86f",
           "first_seen": "2026-11-16T02:42:07+00:00",
           "changed_at": "2026-12-03T09:13:28+00:00",
-          "checked_at": "2026-12-16T03:00:50+00:00",
+          "checked_at": "2026-12-16T18:08:01+00:00",
           "published_at": null,
           "excerpt": "Blog | Groq\nGroq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on Groq every week.\nAI Cloud Blog Careers Contact Start buildi",
           "stale": false
@@ -1225,7 +1225,7 @@
           "content_hash": "ccef0f833a0ac92184cfdea0",
           "first_seen": "2026-12-03T09:13:27+00:00",
           "changed_at": "2026-12-03T09:13:27+00:00",
-          "checked_at": "2026-12-16T03:00:49+00:00",
+          "checked_at": "2026-12-16T18:08:00+00:00",
           "published_at": null,
           "excerpt": "Letter from the CEO: Building the new Groq as the fast AI cloud | Groq\nGroq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on ",
           "stale": false
@@ -1239,7 +1239,7 @@
           "content_hash": "423830fd9df20b20cf6856af",
           "first_seen": "2026-11-16T02:42:06+00:00",
           "changed_at": "2026-12-03T09:13:26+00:00",
-          "checked_at": "2026-12-16T03:00:48+00:00",
+          "checked_at": "2026-12-16T18:07:59+00:00",
           "published_at": null,
           "excerpt": "Groq | Fast, Secure, Reliable AI Infrastructure\nGroq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on Groq every week.\nGroq |",
           "stale": false
@@ -1259,7 +1259,7 @@
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:50+00:00",
+      "last_checked": "2026-12-16T18:08:01+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -1291,7 +1291,7 @@
                 "url": "https://huggingface.co/blog/community",
                 "quote": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:36+00:00",
+                "checked_at": "2026-12-16T18:07:47+00:00",
                 "stale": false
               },
               {
@@ -1299,7 +1299,7 @@
                 "url": "https://huggingface.co/blog",
                 "quote": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:35+00:00",
+                "checked_at": "2026-12-16T18:07:46+00:00",
                 "stale": false
               },
               {
@@ -1325,7 +1325,7 @@
                 "url": "https://huggingface.co/",
                 "quote": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:34+00:00",
+                "checked_at": "2026-12-16T18:07:45+00:00",
                 "stale": false
               }
             ],
@@ -1342,10 +1342,10 @@
           "title": "Hugging Face – Community Blogs",
           "kind": "official",
           "publisher": "hugging-face",
-          "content_hash": "0496ea0780577e2ac55bb10e",
+          "content_hash": "5ae334499adf3ca7e13de6b8",
           "first_seen": "2026-11-16T02:41:53+00:00",
-          "changed_at": "2026-12-16T03:00:36+00:00",
-          "checked_at": "2026-12-16T03:00:36+00:00",
+          "changed_at": "2026-12-16T18:07:47+00:00",
+          "checked_at": "2026-12-16T18:07:47+00:00",
           "published_at": null,
           "excerpt": "Hugging Face – Community Blogs\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nHugging Face – Community Blogs\nSearch models, datasets, users... Ctrl K\nCommunity Articles Back to Articles\nNEW Articles from Team or Enterpr",
           "stale": false
@@ -1356,10 +1356,10 @@
           "title": "Hugging Face – Blog",
           "kind": "official",
           "publisher": "hugging-face",
-          "content_hash": "0367c2d101a4ea9225cf5007",
+          "content_hash": "e9cd3ed48bda0764fc1b64c2",
           "first_seen": "2026-11-16T02:41:52+00:00",
-          "changed_at": "2026-12-16T03:00:35+00:00",
-          "checked_at": "2026-12-16T03:00:35+00:00",
+          "changed_at": "2026-12-16T18:07:46+00:00",
+          "checked_at": "2026-12-16T18:07:46+00:00",
           "published_at": null,
           "excerpt": "Hugging Face – Blog\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nSearch models, datasets, users... Ctrl K\nCommunity Blog & Articles New Article\ncommunity guide open source collab partnerships research NLP Audio CV RL ",
           "stale": false
@@ -1370,10 +1370,10 @@
           "title": "Hugging Face – The AI community building the future.",
           "kind": "official",
           "publisher": "hugging-face",
-          "content_hash": "d889b0a01d635e855c7f4057",
+          "content_hash": "21e7f5216298bc7861a4d30a",
           "first_seen": "2026-11-16T02:41:51+00:00",
-          "changed_at": "2026-12-16T03:00:34+00:00",
-          "checked_at": "2026-12-16T03:00:34+00:00",
+          "changed_at": "2026-12-16T18:07:45+00:00",
+          "checked_at": "2026-12-16T18:07:45+00:00",
           "published_at": null,
           "excerpt": "Hugging Face – The AI community building the future.\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nHugging Face – The AI community building the future.\nSearch models, datasets, users... Ctrl K\nThe AI community building",
           "stale": false
@@ -1393,7 +1393,7 @@
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:36+00:00",
+      "last_checked": "2026-12-16T18:07:47+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -1424,7 +1424,7 @@
                 "url": "https://www.minimax.io/blog/minimax-m31f",
                 "quote": "Today, we officially roll out MiniMax M3.1 Flash. As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:13+00:00",
+                "checked_at": "2026-12-16T18:08:24+00:00",
                 "stale": false
               }
             ],
@@ -1440,7 +1440,7 @@
                 "url": "https://www.minimax.io/blog/m4",
                 "quote": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:12+00:00",
+                "checked_at": "2026-12-16T18:08:23+00:00",
                 "stale": false
               }
             ],
@@ -1474,7 +1474,7 @@
                 "url": "https://www.minimax.io/blog/minimax-m31f",
                 "quote": "MiniMax",
                 "method": "jsonld:legalName",
-                "checked_at": "2026-12-16T03:01:13+00:00",
+                "checked_at": "2026-12-16T18:08:24+00:00",
                 "stale": false
               },
               {
@@ -1482,7 +1482,7 @@
                 "url": "https://www.minimax.io/blog/m4",
                 "quote": "MiniMax",
                 "method": "jsonld:legalName",
-                "checked_at": "2026-12-16T03:01:12+00:00",
+                "checked_at": "2026-12-16T18:08:23+00:00",
                 "stale": false
               },
               {
@@ -1490,7 +1490,7 @@
                 "url": "https://www.minimax.io/",
                 "quote": "MiniMax",
                 "method": "jsonld:legalName",
-                "checked_at": "2026-12-16T03:01:11+00:00",
+                "checked_at": "2026-12-16T18:08:22+00:00",
                 "stale": false
               },
               {
@@ -1516,7 +1516,7 @@
                 "url": "https://www.minimax.io/blog/minimax-m31f",
                 "quote": "2021-12",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:01:13+00:00",
+                "checked_at": "2026-12-16T18:08:24+00:00",
                 "stale": false
               },
               {
@@ -1524,7 +1524,7 @@
                 "url": "https://www.minimax.io/blog/m4",
                 "quote": "2021-12",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:01:12+00:00",
+                "checked_at": "2026-12-16T18:08:23+00:00",
                 "stale": false
               },
               {
@@ -1532,7 +1532,7 @@
                 "url": "https://www.minimax.io/",
                 "quote": "2021-12",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:01:11+00:00",
+                "checked_at": "2026-12-16T18:08:22+00:00",
                 "stale": false
               },
               {
@@ -1558,7 +1558,7 @@
                 "url": "https://www.minimax.io/",
                 "quote": "Building AGI with our mission Intelligence with Everyone. Global leader in multi-modal models and AI-native products with over 300 million users.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:11+00:00",
+                "checked_at": "2026-12-16T18:08:22+00:00",
                 "stale": false
               }
             ],
@@ -1578,7 +1578,7 @@
           "content_hash": "fef0910eec762bfa6af60c91",
           "first_seen": "2026-11-16T02:42:34+00:00",
           "changed_at": "2026-11-16T02:42:34+00:00",
-          "checked_at": "2026-12-16T03:01:14+00:00",
+          "checked_at": "2026-12-16T18:08:25+00:00",
           "published_at": null,
           "excerpt": "MiniMax\nChinese multinational artificial intelligence company",
           "stale": false
@@ -1592,7 +1592,7 @@
           "content_hash": "54fbf2862f762be56516cc63",
           "first_seen": "2026-11-16T02:42:32+00:00",
           "changed_at": "2026-12-04T16:07:32+00:00",
-          "checked_at": "2026-12-16T03:01:13+00:00",
+          "checked_at": "2026-12-16T18:08:24+00:00",
           "published_at": null,
           "excerpt": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research | MiniMax\nToday, we officially roll out MiniMax M3.1 Flash. As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while makin",
           "stale": false
@@ -1606,7 +1606,7 @@
           "content_hash": "53842c34c04cb271a25cf329",
           "first_seen": "2026-12-04T16:07:30+00:00",
           "changed_at": "2026-12-04T16:07:30+00:00",
-          "checked_at": "2026-12-16T03:01:12+00:00",
+          "checked_at": "2026-12-16T18:08:23+00:00",
           "published_at": null,
           "excerpt": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research | MiniMax\nAllow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most int",
           "stale": false
@@ -1617,10 +1617,10 @@
           "title": "MiniMax",
           "kind": "official",
           "publisher": "minimax",
-          "content_hash": "32fe1d447da9312b3394bdf2",
+          "content_hash": "96ed3de4d644f250625be365",
           "first_seen": "2026-11-16T02:42:30+00:00",
-          "changed_at": "2026-12-08T19:38:29+00:00",
-          "checked_at": "2026-12-16T03:01:11+00:00",
+          "changed_at": "2026-12-16T18:08:22+00:00",
+          "checked_at": "2026-12-16T18:08:22+00:00",
           "published_at": null,
           "excerpt": "MiniMax\nBuilding AGI with our mission Intelligence with Everyone. Global leader in multi-modal models and AI-native products with over 300 million users.\nLLM MiniMax M4 MiniMax M3.1 Flash MiniMax M3\nMultimodal MiniMax H3 MiniMax H3 Image MiniMax Speech 2.8 Explore H3 Family\nAll B",
           "stale": false
@@ -1640,7 +1640,7 @@
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:01:14+00:00",
+      "last_checked": "2026-12-16T18:08:25+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "founders",
@@ -1670,7 +1670,7 @@
                 "url": "https://www.wikidata.org/wiki/Q119718658",
                 "quote": "+2023-04-28T00:00:00Z",
                 "method": "wikidata:P571",
-                "checked_at": "2026-12-16T03:00:28+00:00",
+                "checked_at": "2026-12-16T18:07:39+00:00",
                 "stale": false
               }
             ],
@@ -1686,7 +1686,7 @@
                 "url": "https://mistral.ai/",
                 "quote": "2023-04",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:00:25+00:00",
+                "checked_at": "2026-12-16T18:07:36+00:00",
                 "stale": false
               }
             ],
@@ -1704,7 +1704,7 @@
                 "url": "https://mistral.ai/news/",
                 "quote": "Read our blogs to stay up to date on the latest news and research from Mistral.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:27+00:00",
+                "checked_at": "2026-12-16T18:07:38+00:00",
                 "stale": false
               }
             ],
@@ -1720,7 +1720,7 @@
                 "url": "https://mistral.ai/research/",
                 "quote": "Mistral AI is the European frontier AI lab: open-weight models from Large 4 to Voxtral and OCR, plus the research, papers, and benchmarks behind them.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:26+00:00",
+                "checked_at": "2026-12-16T18:07:37+00:00",
                 "stale": false
               }
             ],
@@ -1738,7 +1738,7 @@
                 "url": "https://mistral.ai/",
                 "quote": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:25+00:00",
+                "checked_at": "2026-12-16T18:07:36+00:00",
                 "stale": false
               }
             ],
@@ -1756,7 +1756,7 @@
                 "url": "https://mistral.ai/",
                 "quote": "Mistral AI SAS",
                 "method": "jsonld:legalName",
-                "checked_at": "2026-12-16T03:00:25+00:00",
+                "checked_at": "2026-12-16T18:07:36+00:00",
                 "stale": false
               }
             ],
@@ -1776,7 +1776,7 @@
           "content_hash": "ba816667ef60a26a904f16fb",
           "first_seen": "2026-11-16T02:41:45+00:00",
           "changed_at": "2026-11-16T02:41:45+00:00",
-          "checked_at": "2026-12-16T03:00:28+00:00",
+          "checked_at": "2026-12-16T18:07:39+00:00",
           "published_at": null,
           "excerpt": "Mistral AI\nFrench AI company\nFounded: 2023-04-28",
           "stale": false
@@ -1790,7 +1790,7 @@
           "content_hash": "444f045d2554f0c79a471b57",
           "first_seen": "2026-11-16T02:41:43+00:00",
           "changed_at": "2026-12-13T22:57:58+00:00",
-          "checked_at": "2026-12-16T03:00:27+00:00",
+          "checked_at": "2026-12-16T18:07:38+00:00",
           "published_at": null,
           "excerpt": "Latest news | Mistral\nRead our blogs to stay up to date on the latest news and research from Mistral.\nLatest news | Mistral Skip to content\nResearch Sovereign AI Cloud Customers Company\nIntroducing Mistral Crash Dynamics.\nAll 0 Pages 0 Models 0 Customers 0 News 0\nUnable to load s",
           "stale": false
@@ -1804,7 +1804,7 @@
           "content_hash": "98abcb420d1b9261a251c689",
           "first_seen": "2026-11-16T02:41:42+00:00",
           "changed_at": "2026-12-13T22:57:57+00:00",
-          "checked_at": "2026-12-16T03:00:26+00:00",
+          "checked_at": "2026-12-16T18:07:37+00:00",
           "published_at": null,
           "excerpt": "Mistral Models & AI Research | Open-Weight Frontier Models\nMistral AI is the European frontier AI lab: open-weight models from Large 4 to Voxtral and OCR, plus the research, papers, and benchmarks behind them.\nMistral Models & AI Research | Open-Weight Frontier Models Skip to con",
           "stale": false
@@ -1818,13 +1818,13 @@
           "content_hash": "cbe5665fe7a5dd8fa36b3838",
           "first_seen": "2026-11-16T02:41:41+00:00",
           "changed_at": "2026-12-13T22:57:56+00:00",
-          "checked_at": "2026-12-16T03:00:25+00:00",
+          "checked_at": "2026-12-16T18:07:36+00:00",
           "published_at": null,
           "excerpt": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own\nMistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.\nMistral | #1 in Sovereign AI: Frontier Open Models You Own Sk",
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:28+00:00",
+      "last_checked": "2026-12-16T18:07:39+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "founders",
@@ -1853,25 +1853,7 @@
                 "url": "https://www.wikidata.org/wiki/Q130270266",
                 "quote": "+2023-03-00T00:00:00Z",
                 "method": "wikidata:P571",
-                "checked_at": "2026-12-16T03:01:09+00:00",
-                "stale": false
-              }
-            ],
-            "status": "single_source",
-            "publisher_groups": 1,
-            "fresh_publisher_groups": 1
-          }
-        ],
-        "self_description": [
-          {
-            "value": "Welcome to Moonshot AI. Our mission is to seek the optimal conversion from energy to intelligence.",
-            "evidence": [
-              {
-                "document_id": "579838ab0655839df32b95c5",
-                "url": "https://www.moonshot.ai/",
-                "quote": "Welcome to Moonshot AI. Our mission is to seek the optimal conversion from energy to intelligence.",
-                "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:08+00:00",
+                "checked_at": "2026-12-16T18:08:21+00:00",
                 "stale": false
               }
             ],
@@ -1889,7 +1871,25 @@
                 "url": "https://www.moonshot.ai/about",
                 "quote": "Welcome to Moonshot AI. Our mission is to seek the optimal conversion from energy to intelligence.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:08+00:00",
+                "checked_at": "2026-12-16T18:08:20+00:00",
+                "stale": false
+              }
+            ],
+            "status": "single_source",
+            "publisher_groups": 1,
+            "fresh_publisher_groups": 1
+          }
+        ],
+        "self_description": [
+          {
+            "value": "Welcome to Moonshot AI. Our mission is to seek the optimal conversion from energy to intelligence.",
+            "evidence": [
+              {
+                "document_id": "579838ab0655839df32b95c5",
+                "url": "https://www.moonshot.ai/",
+                "quote": "Welcome to Moonshot AI. Our mission is to seek the optimal conversion from energy to intelligence.",
+                "method": "html_meta",
+                "checked_at": "2026-12-16T18:08:19+00:00",
                 "stale": false
               }
             ],
@@ -1909,23 +1909,9 @@
           "content_hash": "37f1612161b74d0a619fea8f",
           "first_seen": "2026-11-16T02:42:28+00:00",
           "changed_at": "2026-11-16T02:42:28+00:00",
-          "checked_at": "2026-12-16T03:01:09+00:00",
+          "checked_at": "2026-12-16T18:08:21+00:00",
           "published_at": null,
           "excerpt": "Moonshot AI\nChinese multinational artificial intelligence company\nFounded: 2023-03",
-          "stale": false
-        },
-        {
-          "id": "579838ab0655839df32b95c5",
-          "url": "https://www.moonshot.ai/",
-          "title": "Moonshot AI",
-          "kind": "official",
-          "publisher": "moonshot",
-          "content_hash": "d3305b60037ed22a16d9d170",
-          "first_seen": "2026-11-16T02:42:26+00:00",
-          "changed_at": "2026-11-26T17:48:25+00:00",
-          "checked_at": "2026-12-16T03:01:08+00:00",
-          "published_at": null,
-          "excerpt": "Moonshot AI\nWelcome to Moonshot AI. Our mission is to seek the optimal conversion from energy to intelligence.\nKimi Business API Research Download Careers About\nSeeking the optimal conversion from energy to intelligence\nOur research team works toward AGI while sharing the latest ",
           "stale": false
         },
         {
@@ -1937,13 +1923,27 @@
           "content_hash": "0bb46abd2a151d1311cc4d4d",
           "first_seen": "2026-11-16T02:42:27+00:00",
           "changed_at": "2026-11-26T17:48:25+00:00",
-          "checked_at": "2026-12-16T03:01:08+00:00",
+          "checked_at": "2026-12-16T18:08:20+00:00",
           "published_at": null,
           "excerpt": "Moonshot AI\nWelcome to Moonshot AI. Our mission is to seek the optimal conversion from energy to intelligence.\nKimi Business API Research Download Careers About\nA S D F G H J K L ； W E T Y U O P\nSeeking the optimal conversion from energy to intelligence\nT h e f a r s i d e o f t ",
           "stale": false
+        },
+        {
+          "id": "579838ab0655839df32b95c5",
+          "url": "https://www.moonshot.ai/",
+          "title": "Moonshot AI",
+          "kind": "official",
+          "publisher": "moonshot",
+          "content_hash": "d3305b60037ed22a16d9d170",
+          "first_seen": "2026-11-16T02:42:26+00:00",
+          "changed_at": "2026-11-26T17:48:25+00:00",
+          "checked_at": "2026-12-16T18:08:19+00:00",
+          "published_at": null,
+          "excerpt": "Moonshot AI\nWelcome to Moonshot AI. Our mission is to seek the optimal conversion from energy to intelligence.\nKimi Business API Research Download Careers About\nSeeking the optimal conversion from energy to intelligence\nOur research team works toward AGI while sharing the latest ",
+          "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:01:09+00:00",
+      "last_checked": "2026-12-16T18:08:21+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -1974,7 +1974,7 @@
                 "url": "https://openai.com/about/",
                 "quote": "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:18+00:00",
+                "checked_at": "2026-12-16T18:07:29+00:00",
                 "stale": false
               }
             ],
@@ -1990,7 +1990,7 @@
                 "url": "https://openai.com/research/index/",
                 "quote": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:17+00:00",
+                "checked_at": "2026-12-16T18:07:28+00:00",
                 "stale": false
               }
             ],
@@ -2008,7 +2008,7 @@
                 "url": "https://openai.com/",
                 "quote": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:16+00:00",
+                "checked_at": "2026-12-16T18:07:27+00:00",
                 "stale": false
               }
             ],
@@ -2025,10 +2025,10 @@
           "title": "About | OpenAI",
           "kind": "official",
           "publisher": "openai",
-          "content_hash": "be231e8ece80b7eefe272277",
+          "content_hash": "7abc88c362188c888eb22ce0",
           "first_seen": "2026-11-21T15:27:22+00:00",
-          "changed_at": "2026-12-12T00:38:38+00:00",
-          "checked_at": "2026-12-16T03:00:18+00:00",
+          "changed_at": "2026-12-16T18:07:29+00:00",
+          "checked_at": "2026-12-16T18:07:29+00:00",
           "published_at": null,
           "excerpt": "About | OpenAI\nOpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.\nFoundation (opens in a new window)\nLog in Try ChatGPT (opens in a new window)\nTry ChatGPT (opens in a new window) Login\nOpenAI i",
           "stale": false
@@ -2039,10 +2039,10 @@
           "title": "OpenAI Research | OpenAI",
           "kind": "official",
           "publisher": "openai",
-          "content_hash": "f47f31370fdc6e81c88fd809",
+          "content_hash": "eced996590fb05560022cb43",
           "first_seen": "2026-11-21T15:27:21+00:00",
-          "changed_at": "2026-12-12T00:38:37+00:00",
-          "checked_at": "2026-12-16T03:00:17+00:00",
+          "changed_at": "2026-12-16T18:07:28+00:00",
+          "checked_at": "2026-12-16T18:07:28+00:00",
           "published_at": null,
           "excerpt": "OpenAI Research | OpenAI\nWe believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.\nFoundation (opens in a new window)\nLog in Try ChatGPT (opens in a new window)\nT",
           "stale": false
@@ -2053,16 +2053,16 @@
           "title": "OpenAI | Research & Deployment",
           "kind": "official",
           "publisher": "openai",
-          "content_hash": "adee4e3251986bd07e92c811",
+          "content_hash": "8bca475cfa618c2f21d2c640",
           "first_seen": "2026-11-21T15:27:20+00:00",
-          "changed_at": "2026-12-16T03:00:16+00:00",
-          "checked_at": "2026-12-16T03:00:16+00:00",
+          "changed_at": "2026-12-16T18:07:27+00:00",
+          "checked_at": "2026-12-16T18:07:27+00:00",
           "published_at": null,
           "excerpt": "OpenAI | Research & Deployment\nWe believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.\nOpenAI | Research & Deployment\nFoundation (opens in a new window)\nLog in Talk to us Try ChatGPT (opens in a new window)\nTa",
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:18+00:00",
+      "last_checked": "2026-12-16T18:07:29+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -2116,7 +2116,7 @@
                 "url": "https://www.wikidata.org/wiki/Q123367593",
                 "quote": "+2018-00-00T00:00:00Z",
                 "method": "wikidata:P571",
-                "checked_at": "2026-12-16T03:00:57+00:00",
+                "checked_at": "2026-12-16T18:08:08+00:00",
                 "stale": false
               }
             ],
@@ -2136,13 +2136,13 @@
           "content_hash": "850696e3c4784a527d13d3d2",
           "first_seen": "2026-11-16T02:42:15+00:00",
           "changed_at": "2026-11-16T02:42:15+00:00",
-          "checked_at": "2026-12-16T03:00:57+00:00",
+          "checked_at": "2026-12-16T18:08:08+00:00",
           "published_at": null,
           "excerpt": "Runway\nAmerican research company\nFounded: 2018",
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:57+00:00",
+      "last_checked": "2026-12-16T18:08:08+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -2173,7 +2173,7 @@
                 "url": "https://www.together.ai/research-blog",
                 "quote": "Research papers, technical posts, and engineering insights from the Together AI team — covering inference, kernels, model shaping, and agents.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:42+00:00",
+                "checked_at": "2026-12-16T18:07:53+00:00",
                 "stale": false
               }
             ],
@@ -2189,7 +2189,7 @@
                 "url": "https://www.together.ai/research",
                 "quote": "Together Research builds foundational AI systems for production — kernels, inference, model shaping, and agents. Published at top ML conferences.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:41+00:00",
+                "checked_at": "2026-12-16T18:07:52+00:00",
                 "stale": false
               }
             ],
@@ -2239,7 +2239,7 @@
                 "url": "https://www.together.ai/",
                 "quote": "Build what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters — powered by cutting-edge research.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:00:40+00:00",
+                "checked_at": "2026-12-16T18:07:51+00:00",
                 "stale": false
               }
             ],
@@ -2257,7 +2257,7 @@
                 "url": "https://www.together.ai/",
                 "quote": "2022",
                 "method": "jsonld:foundingDate",
-                "checked_at": "2026-12-16T03:00:40+00:00",
+                "checked_at": "2026-12-16T18:07:51+00:00",
                 "stale": false
               }
             ],
@@ -2277,7 +2277,7 @@
           "content_hash": "da36d5c720171713febf900e",
           "first_seen": "2026-11-16T02:42:01+00:00",
           "changed_at": "2026-11-16T02:42:01+00:00",
-          "checked_at": "2026-12-16T03:00:43+00:00",
+          "checked_at": "2026-12-16T18:07:54+00:00",
           "published_at": null,
           "excerpt": "Together AI\nAI startup",
           "stale": false
@@ -2291,7 +2291,7 @@
           "content_hash": "ba325014b151ddcf2be6f278",
           "first_seen": "2026-12-07T20:53:29+00:00",
           "changed_at": "2026-12-07T20:53:29+00:00",
-          "checked_at": "2026-12-16T03:00:42+00:00",
+          "checked_at": "2026-12-16T18:07:53+00:00",
           "published_at": null,
           "excerpt": "Research Blog | Together AI\nResearch papers, technical posts, and engineering insights from the Together AI team — covering inference, kernels, model shaping, and agents.\nResearch Blog | Together AI\nIntroducing Polymorphic Inference →\nHigh-performance inference as APIs\nInference ",
           "stale": false
@@ -2305,7 +2305,7 @@
           "content_hash": "77d87c22b536147da81175a2",
           "first_seen": "2026-12-07T20:53:28+00:00",
           "changed_at": "2026-12-07T20:53:28+00:00",
-          "checked_at": "2026-12-16T03:00:41+00:00",
+          "checked_at": "2026-12-16T18:07:52+00:00",
           "published_at": null,
           "excerpt": "Research | Together AI\nTogether Research builds foundational AI systems for production — kernels, inference, model shaping, and agents. Published at top ML conferences.\nIntroducing Polymorphic Inference →\nHigh-performance inference as APIs\nInference for batch workloads\nToken-base",
           "stale": false
@@ -2319,7 +2319,7 @@
           "content_hash": "9648639b26913d5f4f9dd9a7",
           "first_seen": "2026-11-16T02:41:58+00:00",
           "changed_at": "2026-12-15T03:51:31+00:00",
-          "checked_at": "2026-12-16T03:00:40+00:00",
+          "checked_at": "2026-12-16T18:07:51+00:00",
           "published_at": null,
           "excerpt": "Together AI | The AI Native Cloud\nBuild what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters — powered by cutting-edge research.\nTogether AI | The AI Native Cloud\nIntroducing Polymorphic Inference →\nHigh-performance inference as ",
           "stale": false
@@ -2353,7 +2353,7 @@
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:00:43+00:00",
+      "last_checked": "2026-12-16T18:07:54+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -2383,7 +2383,7 @@
                 "url": "https://chat.z.ai/",
                 "quote": "Meet Z.ai, the AI assistant powered by GLM-5.3-Flash. Build websites, write code, handle long-horizon tasks, and get instant answers. Fast, smart, and reliable.",
                 "method": "html_meta",
-                "checked_at": "2026-12-16T03:01:18+00:00",
+                "checked_at": "2026-12-16T18:08:34+00:00",
                 "stale": false
               }
             ],
@@ -2403,7 +2403,7 @@
           "content_hash": "00d1e482479ab09f2ad813b4",
           "first_seen": "2026-11-16T02:42:40+00:00",
           "changed_at": "2026-11-16T02:42:40+00:00",
-          "checked_at": "2026-12-16T03:01:19+00:00",
+          "checked_at": "2026-12-16T18:08:35+00:00",
           "published_at": null,
           "excerpt": "Z.ai\nChinese technology company based in Beijing",
           "stale": false
@@ -2417,13 +2417,13 @@
           "content_hash": "706e8502c6d954625cedf3fa",
           "first_seen": "2026-11-16T02:42:39+00:00",
           "changed_at": "2026-11-16T02:42:39+00:00",
-          "checked_at": "2026-12-16T03:01:18+00:00",
+          "checked_at": "2026-12-16T18:08:34+00:00",
           "published_at": null,
           "excerpt": "Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash\nMeet Z.ai, the AI assistant powered by GLM-5.3-Flash. Build websites, write code, handle long-horizon tasks, and get instant answers. Fast, smart, and reliable.\nZ.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash",
           "stale": false
         }
       ],
-      "last_checked": "2026-12-16T03:01:19+00:00",
+      "last_checked": "2026-12-16T18:08:35+00:00",
       "status": "evidence_available",
       "unknown_fields": [
         "legal_name",
@@ -2437,6 +2437,19 @@
     }
   ],
   "runs": [
+    {
+      "id": "2026-12-16T18:07:26+00:00-373f62",
+      "started_at": "2026-12-16T18:07:26+00:00",
+      "finished_at": "2026-12-16T18:08:37+00:00",
+      "summary": {
+        "companies": 16,
+        "successful_sources": 49,
+        "failed_sources": 2,
+        "changed_sources": 13,
+        "discovered_candidates": 43,
+        "status": "partial"
+      }
+    },
     {
       "id": "2026-12-16T03:00:15+00:00-21790e",
       "started_at": "2026-12-16T03:00:15+00:00",
@@ -2554,542 +2567,817 @@
         "discovery_error": "TimeoutError",
         "status": "partial"
       }
-    },
-    {
-      "id": "2026-12-06T16:28:02+00:00-bf6e85",
-      "started_at": "2026-12-06T16:28:02+00:00",
-      "finished_at": "2026-12-06T16:29:12+00:00",
-      "summary": {
-        "companies": 16,
-        "successful_sources": 49,
-        "failed_sources": 2,
-        "changed_sources": 7,
-        "discovered_candidates": 49,
-        "status": "partial"
-      }
     }
   ],
   "attempts": [
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "openai",
       "url": "https://openai.com/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:16+00:00"
+      "checked_at": "2026-12-16T18:07:27+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "openai",
       "url": "https://openai.com/research/index/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:17+00:00"
+      "checked_at": "2026-12-16T18:07:28+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "openai",
       "url": "https://openai.com/about/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:18+00:00"
+      "checked_at": "2026-12-16T18:07:29+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "openai",
       "url": "https://www.wikidata.org/w/api.php",
       "status": "unmatched",
       "reason": "No unique website-domain match; not merged",
-      "checked_at": "2026-12-16T03:00:19+00:00"
+      "checked_at": "2026-12-16T18:07:31+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "anthropic",
       "url": "https://www.anthropic.com/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:20+00:00"
+      "checked_at": "2026-12-16T18:07:32+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "anthropic",
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:21+00:00"
+      "checked_at": "2026-12-16T18:07:33+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "anthropic",
       "url": "https://www.anthropic.com/news/announcements",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:22+00:00"
+      "checked_at": "2026-12-16T18:07:34+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "anthropic",
       "url": "https://www.wikidata.org/w/api.php",
       "status": "unmatched",
       "reason": "No unique website-domain match; not merged",
-      "checked_at": "2026-12-16T03:00:24+00:00"
+      "checked_at": "2026-12-16T18:07:35+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "mistral",
       "url": "https://mistral.ai/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:25+00:00"
+      "checked_at": "2026-12-16T18:07:36+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "mistral",
       "url": "https://mistral.ai/research/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:26+00:00"
+      "checked_at": "2026-12-16T18:07:37+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "mistral",
       "url": "https://mistral.ai/news/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:27+00:00"
+      "checked_at": "2026-12-16T18:07:38+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "mistral",
       "url": "https://www.wikidata.org/wiki/Q119718658",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:28+00:00"
+      "checked_at": "2026-12-16T18:07:39+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "cohere",
       "url": "https://cohere.com/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:29+00:00"
+      "checked_at": "2026-12-16T18:07:40+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "cohere",
       "url": "https://cohere.com/blog/transcribe-2",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:30+00:00"
+      "checked_at": "2026-12-16T18:07:41+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "cohere",
       "url": "https://cohere.com/blog",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:31+00:00"
+      "checked_at": "2026-12-16T18:07:43+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "cohere",
       "url": "https://www.wikidata.org/wiki/Q110363143",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:33+00:00"
+      "checked_at": "2026-12-16T18:07:44+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "hugging-face",
       "url": "https://huggingface.co/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:34+00:00"
+      "checked_at": "2026-12-16T18:07:45+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "hugging-face",
       "url": "https://huggingface.co/blog",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:35+00:00"
+      "checked_at": "2026-12-16T18:07:46+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "hugging-face",
       "url": "https://huggingface.co/blog/community",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:36+00:00"
+      "checked_at": "2026-12-16T18:07:47+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "hugging-face",
       "url": "https://www.wikidata.org/w/api.php",
       "status": "unmatched",
       "reason": "No unique website-domain match; not merged",
-      "checked_at": "2026-12-16T03:00:37+00:00"
+      "checked_at": "2026-12-16T18:07:48+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "perplexity",
       "url": "https://www.perplexity.ai/",
       "status": "failed",
       "reason": "HTTP 403",
-      "checked_at": "2026-12-16T03:00:38+00:00"
+      "checked_at": "2026-12-16T18:07:49+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "perplexity",
       "url": "https://www.wikidata.org/w/api.php",
       "status": "unmatched",
       "reason": "No unique website-domain match; not merged",
-      "checked_at": "2026-12-16T03:00:39+00:00"
+      "checked_at": "2026-12-16T18:07:50+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "together",
       "url": "https://www.together.ai/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:40+00:00"
+      "checked_at": "2026-12-16T18:07:51+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "together",
       "url": "https://www.together.ai/research",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:41+00:00"
+      "checked_at": "2026-12-16T18:07:52+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "together",
       "url": "https://www.together.ai/research-blog",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:42+00:00"
+      "checked_at": "2026-12-16T18:07:53+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "together",
       "url": "https://www.wikidata.org/wiki/Q124071418",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:43+00:00"
+      "checked_at": "2026-12-16T18:07:54+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "fireworks",
       "url": "https://fireworks.ai/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:45+00:00"
+      "checked_at": "2026-12-16T18:07:56+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "fireworks",
       "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:46+00:00"
+      "checked_at": "2026-12-16T18:07:56+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "fireworks",
       "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:46+00:00"
+      "checked_at": "2026-12-16T18:07:58+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "fireworks",
       "url": "https://www.wikidata.org/w/api.php",
       "status": "unmatched",
       "reason": "No unique website-domain match; not merged",
-      "checked_at": "2026-12-16T03:00:47+00:00"
+      "checked_at": "2026-12-16T18:07:58+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "groq",
       "url": "https://groq.com/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:48+00:00"
+      "checked_at": "2026-12-16T18:07:59+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "groq",
       "url": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:49+00:00"
+      "checked_at": "2026-12-16T18:08:00+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "groq",
       "url": "https://groq.com/blog",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:50+00:00"
+      "checked_at": "2026-12-16T18:08:01+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "groq",
       "url": "https://www.wikidata.org/w/api.php",
       "status": "unmatched",
       "reason": "No unique website-domain match; not merged",
-      "checked_at": "2026-12-16T03:00:51+00:00"
+      "checked_at": "2026-12-16T18:08:02+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "cerebras",
       "url": "https://www.cerebras.ai/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:52+00:00"
+      "checked_at": "2026-12-16T18:08:03+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "cerebras",
       "url": "https://www.cerebras.ai/blog/inkling-2",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:53+00:00"
+      "checked_at": "2026-12-16T18:08:04+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "cerebras",
       "url": "https://www.cerebras.ai/company",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:54+00:00"
+      "checked_at": "2026-12-16T18:08:05+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "cerebras",
       "url": "https://www.wikidata.org/wiki/Q66604886",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:55+00:00"
+      "checked_at": "2026-12-16T18:08:06+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "runway",
       "url": "https://runwayml.com/",
       "status": "failed",
       "reason": "robots.txt disallows or cannot authorize this URL",
-      "checked_at": "2026-12-16T03:00:55+00:00"
+      "checked_at": "2026-12-16T18:08:06+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "runway",
       "url": "https://www.wikidata.org/wiki/Q123367593",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:57+00:00"
+      "checked_at": "2026-12-16T18:08:08+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "elevenlabs",
       "url": "https://elevenlabs.io/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:58+00:00"
+      "checked_at": "2026-12-16T18:08:10+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "elevenlabs",
       "url": "https://elevenlabs.io/blog/twilio-conversation-relay",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:00:59+00:00"
+      "checked_at": "2026-12-16T18:08:11+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "elevenlabs",
       "url": "https://elevenlabs.io/blog/kpn-mobiel-ai",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:00+00:00"
+      "checked_at": "2026-12-16T18:08:12+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "elevenlabs",
       "url": "https://www.wikidata.org/wiki/Q116798355",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:01+00:00"
+      "checked_at": "2026-12-16T18:08:13+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "deepseek",
       "url": "https://www.deepseek.com/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:03+00:00"
+      "checked_at": "2026-12-16T18:08:14+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "deepseek",
       "url": "https://www.deepseek.com/news/deepseek-v4-1-flash/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:04+00:00"
+      "checked_at": "2026-12-16T18:08:15+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "deepseek",
       "url": "https://www.deepseek.com/news/v4-preview/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:05+00:00"
+      "checked_at": "2026-12-16T18:08:16+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "deepseek",
       "url": "https://www.wikidata.org/wiki/Q131577453",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:06+00:00"
+      "checked_at": "2026-12-16T18:08:17+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "moonshot",
       "url": "https://www.moonshot.ai/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:08+00:00"
+      "checked_at": "2026-12-16T18:08:19+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "moonshot",
       "url": "https://www.moonshot.ai/about",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:08+00:00"
+      "checked_at": "2026-12-16T18:08:20+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "moonshot",
       "url": "https://www.wikidata.org/wiki/Q130270266",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:09+00:00"
+      "checked_at": "2026-12-16T18:08:21+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "minimax",
       "url": "https://www.minimax.io/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:11+00:00"
+      "checked_at": "2026-12-16T18:08:22+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "minimax",
       "url": "https://www.minimax.io/blog/m4",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:12+00:00"
+      "checked_at": "2026-12-16T18:08:23+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "minimax",
       "url": "https://www.minimax.io/blog/minimax-m31f",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:13+00:00"
+      "checked_at": "2026-12-16T18:08:24+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "minimax",
       "url": "https://www.wikidata.org/wiki/Q130263208",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:14+00:00"
+      "checked_at": "2026-12-16T18:08:25+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "z-ai",
       "url": "https://z.ai/",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:18+00:00"
+      "checked_at": "2026-12-16T18:08:34+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "z-ai",
       "url": "https://www.wikidata.org/wiki/Q129572031",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:19+00:00"
+      "checked_at": "2026-12-16T18:08:35+00:00"
     },
     {
-      "run_id": "2026-12-16T03:00:15+00:00-21790e",
+      "run_id": "2026-12-16T18:07:26+00:00-373f62",
       "company_id": "discovery",
       "url": "https://query.wikidata.org/sparql",
       "status": "ok",
       "reason": "",
-      "checked_at": "2026-12-16T03:01:26+00:00"
+      "checked_at": "2026-12-16T18:08:37+00:00"
     }
   ],
   "candidates": [
     {
-      "id": "334d311fece380271c6f5f51",
-      "name": "brillQ",
-      "website": "https://brillq.today/",
-      "source": "http://www.wikidata.org/entity/Q142364997",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "id": "3ff6b610f6a88b1880a63484",
+      "name": "Algolia",
+      "website": "http://www.algolia.com/",
+      "source": "http://www.wikidata.org/entity/Q17150241",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
       "status": "needs_review"
     },
     {
-      "id": "27577f54ee58c05e0fc6bc6e",
-      "name": "Oriserve",
-      "website": "https://oriserve.com/",
-      "source": "http://www.wikidata.org/entity/Q142367245",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "id": "7ae59b67b71d47ec86d9a719",
+      "name": "LiveChat",
+      "website": "https://www.livechat.com/",
+      "source": "http://www.wikidata.org/entity/Q1763653",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
       "status": "needs_review"
     },
     {
-      "id": "b8b13554a5e4d234833bc43f",
-      "name": "Catalys AI",
-      "website": "https://catalys.ai/",
-      "source": "http://www.wikidata.org/entity/Q142369935",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "id": "0189d76d005b8ae3566b3d4f",
+      "name": "OpenAI",
+      "website": "https://openaifoundation.org/",
+      "source": "http://www.wikidata.org/entity/Q21708200",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
       "status": "needs_review"
     },
     {
-      "id": "97bf429eba3ed0c0df378566",
-      "name": "SevvenLabs",
-      "website": "https://sevvenlabs.com/",
-      "source": "http://www.wikidata.org/entity/Q142373972",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "id": "73fd3dfe4dcd83a5d430ab4e",
+      "name": "Sensorica",
+      "website": "http://www.sensorica.co/",
+      "source": "http://www.wikidata.org/entity/Q22908637",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
       "status": "needs_review"
     },
     {
-      "id": "cc15c1599f07eea940d85256",
-      "name": "Zebracat",
-      "website": "https://www.zebracat.ai/",
-      "source": "http://www.wikidata.org/entity/Q142382657",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "id": "1eecb5feb71ebbaa923e626a",
+      "name": "IPsoft Amelia",
+      "website": "http://www.ipsoft.com/amelia/",
+      "source": "http://www.wikidata.org/entity/Q23924613",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
       "status": "needs_review"
     },
     {
-      "id": "3886548f21972e40c6feb6b8",
-      "name": "Vora Compute",
-      "website": "https://voracompute.com/",
-      "source": "http://www.wikidata.org/entity/Q142382944",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "id": "9ec0c1b645861e60f2d1b8ef",
+      "name": "Nervana Systems",
+      "website": "http://nervanasys.com/",
+      "source": "http://www.wikidata.org/entity/Q23924629",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
       "status": "needs_review"
     },
     {
-      "id": "ec442bf4629d9f6fb9fcb819",
-      "name": "SOART",
-      "website": "https://soart.studio/",
-      "source": "http://www.wikidata.org/entity/Q142384503",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "id": "e9d000ef4f1d88a416ea6ef7",
+      "name": "Dataiku",
+      "website": "http://www.dataiku.com/",
+      "source": "http://www.wikidata.org/entity/Q24940442",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "e670676f4e41a015487fd595",
+      "name": "Association for the Advancement of Artificial Intelligence",
+      "website": "https://www.aaai.org/",
+      "source": "http://www.wikidata.org/entity/Q2739680",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "4c55274fa77489379ffa4de3",
+      "name": "Devoteam Group",
+      "website": "http://www.devoteam.com/",
+      "source": "http://www.wikidata.org/entity/Q3025539",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "25bd0736c4e182b93ff3e775",
+      "name": "Google",
+      "website": "http://ai.google/",
+      "source": "http://www.wikidata.org/entity/Q30688088",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "0f5acfa87f38743d2906efc8",
+      "name": "WordLift",
+      "website": "https://wordlift.io/",
+      "source": "http://www.wikidata.org/entity/Q31998763",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "5ab23849a73789d3b0e6d4a2",
+      "name": "Rotimatic",
+      "website": "https://rotimatic.com/",
+      "source": "http://www.wikidata.org/entity/Q39057026",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "c30403fd441432102b2b2175",
+      "name": "Altair Engineering",
+      "website": "https://www.altair.com/",
+      "source": "http://www.wikidata.org/entity/Q434017",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "dcf04d85e4b20043552c2c25",
+      "name": "Nebius Group",
+      "website": "https://nebius.group/",
+      "source": "http://www.wikidata.org/entity/Q47120756",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "7720aad87802f5c2b87c4846",
+      "name": "Netomi",
+      "website": "https://www.netomi.com/",
+      "source": "http://www.wikidata.org/entity/Q48727994",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "6777c6ade5f78185819f0b0f",
+      "name": "Brighterion",
+      "website": "http://www.brighterion.com/",
+      "source": "http://www.wikidata.org/entity/Q4967530",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "33cd425e6ee4d0ec96f604ce",
+      "name": "Coherent Solutions",
+      "website": "https://www.coherentsolutions.com/",
+      "source": "http://www.wikidata.org/entity/Q5141345",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "bdd79973d0cbffe0e29054dd",
+      "name": "Preferred Networks",
+      "website": "https://www.preferred.jp/",
+      "source": "http://www.wikidata.org/entity/Q53309069",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "1a329399ad18b7ecb7ba53e2",
+      "name": "Salesforce Marketing Cloud",
+      "website": "https://www.salesforce.com/marketing/",
+      "source": "http://www.wikidata.org/entity/Q5419210",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "26e1c3e0cc97c63d0c26448a",
+      "name": "Active Intelligence Pte Ltd",
+      "website": "https://www.active.ai/",
+      "source": "http://www.wikidata.org/entity/Q55603169",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "40477b125f1f084904342606",
+      "name": "Affine",
+      "website": "https://affine.ai/",
+      "source": "http://www.wikidata.org/entity/Q55603276",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "22e55108a61d9699f1603ff3",
+      "name": "SenseTime",
+      "website": "https://www.sensetime.com/",
+      "source": "http://www.wikidata.org/entity/Q55716258",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "e3fad8d0511fa12fbfb88790",
+      "name": "Q56316832",
+      "website": "https://mwm.ai/",
+      "source": "http://www.wikidata.org/entity/Q56316832",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "c801956ab00498ea617b7ca6",
+      "name": "Appen",
+      "website": "https://www.appen.com/",
+      "source": "http://www.wikidata.org/entity/Q60741122",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "ef75ef19dfc6aa1c99e51ba3",
+      "name": "drive.ai",
+      "website": "http://drive.ai/",
+      "source": "http://www.wikidata.org/entity/Q60741239",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "06a84a07f73515b072c25c82",
+      "name": "Faculty",
+      "website": "http://faculty.ai/",
+      "source": "http://www.wikidata.org/entity/Q60776406",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "8be5de6ee92542fbbc15d579",
+      "name": "LabMinds",
+      "website": "https://www.labminds.com/",
+      "source": "http://www.wikidata.org/entity/Q63341746",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "4416eb0b78acdf6b80803590",
+      "name": "Hypergiant Industries",
+      "website": "https://www.hypergiant.com/",
+      "source": "http://www.wikidata.org/entity/Q65079396",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "647e7a7dbd9b8d548507fd38",
+      "name": "Leap Motion",
+      "website": "https://www.ultraleap.com/",
+      "source": "http://www.wikidata.org/entity/Q6509916",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "e67851afcf52e6777dcdd700",
+      "name": "Element AI",
+      "website": "https://www.elementai.com/",
+      "source": "http://www.wikidata.org/entity/Q65117775",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "4322b99ba3fbc48417c442b5",
+      "name": "Babelscape",
+      "website": "https://babelscape.com/",
+      "source": "http://www.wikidata.org/entity/Q66098734",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "c63bf588d90f9d1067d14a68",
+      "name": "Text",
+      "website": "https://investor.text.com/",
+      "source": "http://www.wikidata.org/entity/Q6658155",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "699821d86149d838e9dd76b5",
+      "name": "Maluuba",
+      "website": "http://www.maluuba.com/",
+      "source": "http://www.wikidata.org/entity/Q6745011",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "f21e3973cf213fd86b59446d",
+      "name": "Nanosemantics Lab",
+      "website": "https://nanosemantics.ai/",
+      "source": "http://www.wikidata.org/entity/Q68227321",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "eba0cfa9afb9e34d9accbb7d",
+      "name": "CyberLink",
+      "website": "https://www.cyberlink.com/",
+      "source": "http://www.wikidata.org/entity/Q707730",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "c195d10114a02d4874f47647",
+      "name": "Sensory, Inc.",
+      "website": "https://www.sensory.com/",
+      "source": "http://www.wikidata.org/entity/Q7451107",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "96491a38610c669b7a1aecb9",
+      "name": "Worknet",
+      "website": "https://www.worknet.ai/",
+      "source": "http://www.wikidata.org/entity/Q8035039",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "ae0b533e25dbcffd89323b0d",
+      "name": "Naver Labs Europe",
+      "website": "https://europe.naverlabs.com/",
+      "source": "http://www.wikidata.org/entity/Q81486397",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "2c4ae503e2065a6586c962b7",
+      "name": "Smart CT Solutions",
+      "website": "https://smartctsolutions.com/",
+      "source": "http://www.wikidata.org/entity/Q87138310",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "f9ee586c8cfd55e0a25254b5",
+      "name": "German Research Center for Artificial Intelligence",
+      "website": "https://www.dfki.de/",
+      "source": "http://www.wikidata.org/entity/Q896469",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "87f79b05df8ad3ae05456fe6",
+      "name": "Enveda",
+      "website": "https://www.enveda.com/",
+      "source": "http://www.wikidata.org/entity/Q94505592",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "0013600545a46831d478c52b",
+      "name": "Augustus Intelligence",
+      "website": "https://www.augustusai.com/",
+      "source": "http://www.wikidata.org/entity/Q96313095",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "a4b110f56cd6e29fc2ee03f5",
+      "name": "Fast.ai",
+      "website": "http://www.fast.ai/",
+      "source": "http://www.wikidata.org/entity/Q96377821",
+      "discovered_at": "2026-12-16T18:08:37+00:00",
       "status": "needs_review"
     },
     {
@@ -3097,94 +3385,6 @@
       "name": "CDLI",
       "website": "https://cdli.ai/",
       "source": "http://www.wikidata.org/entity/Q142384584",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "0206a2b80c2af7485f9b165e",
-      "name": "Sonilo Inc",
-      "website": "https://sonilo.com/",
-      "source": "http://www.wikidata.org/entity/Q142384591",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "33797c3830b174a1b36d8d4a",
-      "name": "Sonilo Lab",
-      "website": "https://sonilo.com/lab",
-      "source": "http://www.wikidata.org/entity/Q142384660",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "39ebffb0bc2543965c6fb087",
-      "name": "Softsasi",
-      "website": "https://www.softsasi.com/",
-      "source": "http://www.wikidata.org/entity/Q142386933",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "f1b0d7a1ef2504e6f86010a6",
-      "name": "Arellano Global",
-      "website": "https://arellanoglobal.org/",
-      "source": "http://www.wikidata.org/entity/Q142391524",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "8f62b2fd22aeafaa5b439398",
-      "name": "PredCo",
-      "website": "https://www.predco.ai/",
-      "source": "http://www.wikidata.org/entity/Q142395399",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "b493d8426b1a481947c5ef31",
-      "name": "NARIRO SOFTWARE PRIVATE LIMITED",
-      "website": "https://nariro.com/",
-      "source": "http://www.wikidata.org/entity/Q142395404",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "a548c4f77bf8f02130bcb380",
-      "name": "Indika AI",
-      "website": "https://indikaai.com/",
-      "source": "http://www.wikidata.org/entity/Q142395407",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "cd3191bb26c4f4230a58c640",
-      "name": "Nyaay AI",
-      "website": "https://www.nyaayai.com/",
-      "source": "http://www.wikidata.org/entity/Q142395433",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "e77c392384da1b49eaf49b28",
-      "name": "Volnyn",
-      "website": "https://volnyn.com/",
-      "source": "http://www.wikidata.org/entity/Q142396331",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "663fb5e6fe6c0a8fcbed1f6f",
-      "name": "Korea Deep Learning",
-      "website": "https://koreadeep.com/",
-      "source": "http://www.wikidata.org/entity/Q142401324",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "48da09d7ad09d483dcb9ea4f",
-      "name": "Bard",
-      "website": "https://www.bard.cards/",
-      "source": "http://www.wikidata.org/entity/Q142401394",
       "discovered_at": "2026-12-16T03:01:26+00:00",
       "status": "needs_review"
     },
@@ -3197,146 +3397,10 @@
       "status": "needs_review"
     },
     {
-      "id": "f7acc4829f36462b963cf09d",
-      "name": "Plugsky",
-      "website": "https://plugsky.com/",
-      "source": "http://www.wikidata.org/entity/Q142403550",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "c1bdeb16cce58e0057fbf06a",
-      "name": "dizaine",
-      "website": "https://dizaine.ch/",
-      "source": "http://www.wikidata.org/entity/Q142407278",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "1967b98904f5a61c3e688d57",
-      "name": "XIMETIX",
-      "website": "https://ximetix.com/",
-      "source": "http://www.wikidata.org/entity/Q142407860",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "34648c7b31ef7cfc229c71ce",
-      "name": "Retell AI",
-      "website": "https://www.retellai.com/",
-      "source": "http://www.wikidata.org/entity/Q142409684",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "f06575e817ec71792346a01c",
-      "name": "Keenable",
-      "website": "https://keenable.ai/",
-      "source": "http://www.wikidata.org/entity/Q142416433",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "4b19695e8bdfd1d225386c3c",
-      "name": "Omega Venture Partners",
-      "website": "https://www.omegavp.com/",
-      "source": "http://www.wikidata.org/entity/Q142421038",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "5333890ed1290ed4a6c3d7f3",
-      "name": "Insight7",
-      "website": "https://insight7.io/",
-      "source": "http://www.wikidata.org/entity/Q142425009",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "e381eba0da7480b3804e7ca0",
-      "name": "ChiPierce",
-      "website": "https://www.chipierce.com/",
-      "source": "http://www.wikidata.org/entity/Q142431243",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "5ed9389a362061ed7fab6eeb",
-      "name": "Phoenix",
-      "website": "https://phoenix.so/",
-      "source": "http://www.wikidata.org/entity/Q142441112",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "d5e2e7ae3c700efef82aa203",
-      "name": "Luxicon",
-      "website": "https://luxicon.ai/",
-      "source": "http://www.wikidata.org/entity/Q142443468",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "5158fc0a8d7f1fccc89c620d",
-      "name": "Neurala",
-      "website": "https://www.neurala.com/",
-      "source": "http://www.wikidata.org/entity/Q142449438",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "10c13c59aed842ca4c8f605d",
-      "name": "WEKA",
-      "website": "https://www.weka.io/",
-      "source": "http://www.wikidata.org/entity/Q142456303",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "d3831a0f5f1ccb211fe4cbf8",
-      "name": "Swarms",
-      "website": "https://swarms.ai/",
-      "source": "http://www.wikidata.org/entity/Q142460016",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "3e97e4a0b7666e682c3d0584",
-      "name": "Oriane",
-      "website": "https://www.oriane.xyz/",
-      "source": "http://www.wikidata.org/entity/Q142460954",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "528a88549961f843907f8bec",
-      "name": "Augurithm",
-      "website": "https://augurithm.ai/",
-      "source": "http://www.wikidata.org/entity/Q142462231",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "45e2d73f8d30696969806162",
-      "name": "JenX AI Technologies",
-      "website": "https://www.jenxaitechnologies.com/",
-      "source": "http://www.wikidata.org/entity/Q142480387",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "b0ae9ca65fc7ba346d6a03f1",
-      "name": "LUA Vision",
-      "website": "https://lua.vision/",
-      "source": "http://www.wikidata.org/entity/Q142506833",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "83686f624fff8f246ca18111",
-      "name": "Augnix AI",
-      "website": "https://www.augnixai.com/",
-      "source": "http://www.wikidata.org/entity/Q142511504",
+      "id": "62c41775f02ec6bce43597ed",
+      "name": "holr",
+      "website": "https://holr.ai/",
+      "source": "http://www.wikidata.org/entity/Q142580713",
       "discovered_at": "2026-12-16T03:01:26+00:00",
       "status": "needs_review"
     },
@@ -3357,18 +3421,74 @@
       "status": "needs_review"
     },
     {
-      "id": "1064049937d8b86a54b385fa",
-      "name": "FUTURETECH",
-      "website": "https://www.futuretech.com.tr/",
-      "source": "http://www.wikidata.org/entity/Q142572817",
+      "id": "d3831a0f5f1ccb211fe4cbf8",
+      "name": "Swarms",
+      "website": "https://swarms.ai/",
+      "source": "http://www.wikidata.org/entity/Q142460016",
       "discovered_at": "2026-12-16T03:01:26+00:00",
       "status": "needs_review"
     },
     {
-      "id": "62c41775f02ec6bce43597ed",
-      "name": "holr",
-      "website": "https://holr.ai/",
-      "source": "http://www.wikidata.org/entity/Q142580713",
+      "id": "b8b13554a5e4d234833bc43f",
+      "name": "Catalys AI",
+      "website": "https://catalys.ai/",
+      "source": "http://www.wikidata.org/entity/Q142369935",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "0206a2b80c2af7485f9b165e",
+      "name": "Sonilo Inc",
+      "website": "https://sonilo.com/",
+      "source": "http://www.wikidata.org/entity/Q142384591",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "b493d8426b1a481947c5ef31",
+      "name": "NARIRO SOFTWARE PRIVATE LIMITED",
+      "website": "https://nariro.com/",
+      "source": "http://www.wikidata.org/entity/Q142395404",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "e77c392384da1b49eaf49b28",
+      "name": "Volnyn",
+      "website": "https://volnyn.com/",
+      "source": "http://www.wikidata.org/entity/Q142396331",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "c1bdeb16cce58e0057fbf06a",
+      "name": "dizaine",
+      "website": "https://dizaine.ch/",
+      "source": "http://www.wikidata.org/entity/Q142407278",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "5ed9389a362061ed7fab6eeb",
+      "name": "Phoenix",
+      "website": "https://phoenix.so/",
+      "source": "http://www.wikidata.org/entity/Q142441112",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "d5e2e7ae3c700efef82aa203",
+      "name": "Luxicon",
+      "website": "https://luxicon.ai/",
+      "source": "http://www.wikidata.org/entity/Q142443468",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "b0ae9ca65fc7ba346d6a03f1",
+      "name": "LUA Vision",
+      "website": "https://lua.vision/",
+      "source": "http://www.wikidata.org/entity/Q142506833",
       "discovered_at": "2026-12-16T03:01:26+00:00",
       "status": "needs_review"
     },
@@ -3381,14 +3501,6 @@
       "status": "needs_review"
     },
     {
-      "id": "9e6f7f1dfb1af6f3bff64094",
-      "name": "Nomisma AI",
-      "website": "https://www.nomisma.ai/",
-      "source": "http://www.wikidata.org/entity/Q142597565",
-      "discovered_at": "2026-12-16T03:01:26+00:00",
-      "status": "needs_review"
-    },
-    {
       "id": "05c3e4ae881b0247171c7834",
       "name": "SAS Institute",
       "website": "http://www.sas.com/",
@@ -3397,10 +3509,82 @@
       "status": "needs_review"
     },
     {
-      "id": "c77a0f1cbcaa084b46515560",
-      "name": "Google DeepMind",
-      "website": "https://deepmind.google/",
-      "source": "http://www.wikidata.org/entity/Q15733006",
+      "id": "f7acc4829f36462b963cf09d",
+      "name": "Plugsky",
+      "website": "https://plugsky.com/",
+      "source": "http://www.wikidata.org/entity/Q142403550",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "1967b98904f5a61c3e688d57",
+      "name": "XIMETIX",
+      "website": "https://ximetix.com/",
+      "source": "http://www.wikidata.org/entity/Q142407860",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "f06575e817ec71792346a01c",
+      "name": "Keenable",
+      "website": "https://keenable.ai/",
+      "source": "http://www.wikidata.org/entity/Q142416433",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "5333890ed1290ed4a6c3d7f3",
+      "name": "Insight7",
+      "website": "https://insight7.io/",
+      "source": "http://www.wikidata.org/entity/Q142425009",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "10c13c59aed842ca4c8f605d",
+      "name": "WEKA",
+      "website": "https://www.weka.io/",
+      "source": "http://www.wikidata.org/entity/Q142456303",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "334d311fece380271c6f5f51",
+      "name": "brillQ",
+      "website": "https://brillq.today/",
+      "source": "http://www.wikidata.org/entity/Q142364997",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "27577f54ee58c05e0fc6bc6e",
+      "name": "Oriserve",
+      "website": "https://oriserve.com/",
+      "source": "http://www.wikidata.org/entity/Q142367245",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "ec442bf4629d9f6fb9fcb819",
+      "name": "SOART",
+      "website": "https://soart.studio/",
+      "source": "http://www.wikidata.org/entity/Q142384503",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "a548c4f77bf8f02130bcb380",
+      "name": "Indika AI",
+      "website": "https://indikaai.com/",
+      "source": "http://www.wikidata.org/entity/Q142395407",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "528a88549961f843907f8bec",
+      "name": "Augurithm",
+      "website": "https://augurithm.ai/",
+      "source": "http://www.wikidata.org/entity/Q142462231",
       "discovered_at": "2026-12-16T03:01:26+00:00",
       "status": "needs_review"
     },
@@ -3413,10 +3597,170 @@
       "status": "needs_review"
     },
     {
+      "id": "33797c3830b174a1b36d8d4a",
+      "name": "Sonilo Lab",
+      "website": "https://sonilo.com/lab",
+      "source": "http://www.wikidata.org/entity/Q142384660",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "8f62b2fd22aeafaa5b439398",
+      "name": "PredCo",
+      "website": "https://www.predco.ai/",
+      "source": "http://www.wikidata.org/entity/Q142395399",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "663fb5e6fe6c0a8fcbed1f6f",
+      "name": "Korea Deep Learning",
+      "website": "https://koreadeep.com/",
+      "source": "http://www.wikidata.org/entity/Q142401324",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "97bf429eba3ed0c0df378566",
+      "name": "SevvenLabs",
+      "website": "https://sevvenlabs.com/",
+      "source": "http://www.wikidata.org/entity/Q142373972",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "48da09d7ad09d483dcb9ea4f",
+      "name": "Bard",
+      "website": "https://www.bard.cards/",
+      "source": "http://www.wikidata.org/entity/Q142401394",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "3e97e4a0b7666e682c3d0584",
+      "name": "Oriane",
+      "website": "https://www.oriane.xyz/",
+      "source": "http://www.wikidata.org/entity/Q142460954",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "9e6f7f1dfb1af6f3bff64094",
+      "name": "Nomisma AI",
+      "website": "https://www.nomisma.ai/",
+      "source": "http://www.wikidata.org/entity/Q142597565",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "cc15c1599f07eea940d85256",
+      "name": "Zebracat",
+      "website": "https://www.zebracat.ai/",
+      "source": "http://www.wikidata.org/entity/Q142382657",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "3886548f21972e40c6feb6b8",
+      "name": "Vora Compute",
+      "website": "https://voracompute.com/",
+      "source": "http://www.wikidata.org/entity/Q142382944",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "cd3191bb26c4f4230a58c640",
+      "name": "Nyaay AI",
+      "website": "https://www.nyaayai.com/",
+      "source": "http://www.wikidata.org/entity/Q142395433",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "4b19695e8bdfd1d225386c3c",
+      "name": "Omega Venture Partners",
+      "website": "https://www.omegavp.com/",
+      "source": "http://www.wikidata.org/entity/Q142421038",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "5158fc0a8d7f1fccc89c620d",
+      "name": "Neurala",
+      "website": "https://www.neurala.com/",
+      "source": "http://www.wikidata.org/entity/Q142449438",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "c77a0f1cbcaa084b46515560",
+      "name": "Google DeepMind",
+      "website": "https://deepmind.google/",
+      "source": "http://www.wikidata.org/entity/Q15733006",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
       "id": "4e9e4af80f9b9a57ad293ce2",
       "name": "GoodData.AI",
       "website": "https://www.gooddata.ai/",
       "source": "http://www.wikidata.org/entity/Q16840626",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "39ebffb0bc2543965c6fb087",
+      "name": "Softsasi",
+      "website": "https://www.softsasi.com/",
+      "source": "http://www.wikidata.org/entity/Q142386933",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "34648c7b31ef7cfc229c71ce",
+      "name": "Retell AI",
+      "website": "https://www.retellai.com/",
+      "source": "http://www.wikidata.org/entity/Q142409684",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "83686f624fff8f246ca18111",
+      "name": "Augnix AI",
+      "website": "https://www.augnixai.com/",
+      "source": "http://www.wikidata.org/entity/Q142511504",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "e381eba0da7480b3804e7ca0",
+      "name": "ChiPierce",
+      "website": "https://www.chipierce.com/",
+      "source": "http://www.wikidata.org/entity/Q142431243",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "f1b0d7a1ef2504e6f86010a6",
+      "name": "Arellano Global",
+      "website": "https://arellanoglobal.org/",
+      "source": "http://www.wikidata.org/entity/Q142391524",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "1064049937d8b86a54b385fa",
+      "name": "FUTURETECH",
+      "website": "https://www.futuretech.com.tr/",
+      "source": "http://www.wikidata.org/entity/Q142572817",
+      "discovered_at": "2026-12-16T03:01:26+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "45e2d73f8d30696969806162",
+      "name": "JenX AI Technologies",
+      "website": "https://www.jenxaitechnologies.com/",
+      "source": "http://www.wikidata.org/entity/Q142480387",
       "discovered_at": "2026-12-16T03:01:26+00:00",
       "status": "needs_review"
     },
@@ -6691,353 +7035,100 @@
       "source": "http://www.wikidata.org/entity/Q140676421",
       "discovered_at": "2026-12-04T16:07:42+00:00",
       "status": "needs_review"
-    },
-    {
-      "id": "53860ca94c40e66951c94a71",
-      "name": "HoneCraft",
-      "website": "https://honecraft.pt/",
-      "source": "http://www.wikidata.org/entity/Q140773564",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "783da63280a52172a857e795",
-      "name": "XinWoRen",
-      "website": "https://xinworen.com/",
-      "source": "http://www.wikidata.org/entity/Q140825059",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "09e490edf0fdc50352a1b668",
-      "name": "Mastheads",
-      "website": "https://mastheads.app/",
-      "source": "http://www.wikidata.org/entity/Q140651148",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "baa7941d4e12f1e857af9ade",
-      "name": "Vynalth AI",
-      "website": "https://vynalthai.com/",
-      "source": "http://www.wikidata.org/entity/Q140676915",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "4e6347dc3b4d28ad83ce6700",
-      "name": "Legato",
-      "website": "https://www.legato.ai/",
-      "source": "http://www.wikidata.org/entity/Q140719953",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "b43c84c6e1ceee7489611bfb",
-      "name": "Versos AI",
-      "website": "https://www.versos.ai/",
-      "source": "http://www.wikidata.org/entity/Q140775711",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "86ab28828b76b90a91bf3e78",
-      "name": "Macroscope",
-      "website": "https://macroscope.com/",
-      "source": "http://www.wikidata.org/entity/Q140640104",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "340890e233ae461130b8e0e5",
-      "name": "Webuild Tech",
-      "website": "https://www.webuild.cn/",
-      "source": "http://www.wikidata.org/entity/Q140673689",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "e00056db57f18f882ba7de51",
-      "name": "AI Pirates",
-      "website": "https://ai-pirates.com/",
-      "source": "http://www.wikidata.org/entity/Q140779153",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "53b61a08903ab6868cd989d1",
-      "name": "Cultivator AI",
-      "website": "https://cultivator.dev/",
-      "source": "http://www.wikidata.org/entity/Q140782874",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "6cc6f42c11c91412198e64ce",
-      "name": "identifiable",
-      "website": "https://identifiable.ca/",
-      "source": "http://www.wikidata.org/entity/Q140757787",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "c1fe754600d8055434c54cea",
-      "name": "Agentic Index",
-      "website": "https://agenticindex.io/",
-      "source": "http://www.wikidata.org/entity/Q140800501",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "cf673b289ed523dfecf89cb4",
-      "name": "Kraionyx AI",
-      "website": "https://www.kraionyx.com/",
-      "source": "http://www.wikidata.org/entity/Q140632977",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "30941fc824422292896221b8",
-      "name": "Olindias",
-      "website": "https://www.olindias.com/",
-      "source": "http://www.wikidata.org/entity/Q140655103",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "1a13159eb9a95180be2ba311",
-      "name": "Iris",
-      "website": "https://chatwithiris.com/",
-      "source": "http://www.wikidata.org/entity/Q140782505",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "c9543a15947f506ebc634702",
-      "name": "Scorecard AI",
-      "website": "https://www.scorecard.io/",
-      "source": "http://www.wikidata.org/entity/Q140793376",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "ccff2534c85191e74016326a",
-      "name": "Atomic Apps AI",
-      "website": "https://www.atomicapps.ai/",
-      "source": "http://www.wikidata.org/entity/Q140738961",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "cb684265586a8786cfeb1492",
-      "name": "Invisible Hand Technologies",
-      "website": "https://invisiblehand.tech/",
-      "source": "http://www.wikidata.org/entity/Q140681607",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "dcc3a8fd417073065f78c27e",
-      "name": "Gaia Exploration Technologies Pte. Ltd.",
-      "website": "https://www.gaiaexplor.com/",
-      "source": "http://www.wikidata.org/entity/Q140734499",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "64e37509cc7c3ecb9504171b",
-      "name": "NeuraLia Labs",
-      "website": "https://www.neuralialabs.com/",
-      "source": "http://www.wikidata.org/entity/Q140677028",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "697a6dc19ed81976f3d6aee3",
-      "name": "Q140694716",
-      "website": "https://www.deutschlandgpt.de/",
-      "source": "http://www.wikidata.org/entity/Q140694716",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "6f9b15d8ecc4f482f904a996",
-      "name": "Turtle AI Coworker",
-      "website": "https://www.turtleaicoworker.com/",
-      "source": "http://www.wikidata.org/entity/Q140756424",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "e22c22a0bf3c17c99096cfc6",
-      "name": "ONBO",
-      "website": "https://samta.ai/products/onboarding-kyc",
-      "source": "http://www.wikidata.org/entity/Q140834171",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "da191a6cc53e2f800b200a20",
-      "name": "Modelos Inteligencia Artificial",
-      "website": "https://modelosinteligenciaartificial.es/",
-      "source": "http://www.wikidata.org/entity/Q140674917",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "e7d0d9aff05e3b4feec6c532",
-      "name": "Les Intelligences Connectées",
-      "website": "https://les-intelligences-connectees.com/",
-      "source": "http://www.wikidata.org/entity/Q140706701",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "bef3c238cd05dde03cfa2908",
-      "name": "VEDA",
-      "website": "https://samta.ai/products/veda-ai-decision-analytics-platform",
-      "source": "http://www.wikidata.org/entity/Q140833714",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "55e96d9a31589b39876b8118",
-      "name": "TATVA",
-      "website": "https://samta.ai/products/tatva-ai-hiring-assessment-platform",
-      "source": "http://www.wikidata.org/entity/Q140833965",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "ad73559b7b25be7fb12ae33a",
-      "name": "CORA",
-      "website": "https://samta.ai/products/cora-ai-driven-property-management-software",
-      "source": "http://www.wikidata.org/entity/Q140834083",
-      "discovered_at": "2026-12-04T16:07:42+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "2aee2c25be6fefd4caebc651",
-      "name": "FLOE",
-      "website": "https://floe.ar/",
-      "source": "http://www.wikidata.org/entity/Q140518118",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "3c88284e881eaaefb7664183",
-      "name": "BIXSO",
-      "website": "https://bixso.ai/",
-      "source": "http://www.wikidata.org/entity/Q140460194",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "a0e9d3868579a35abe94c466",
-      "name": "Q140495761",
-      "website": "https://nowve.fr/",
-      "source": "http://www.wikidata.org/entity/Q140495761",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "7ccdfb4636d7b5308508310a",
-      "name": "T-NEX GmbH",
-      "website": "https://t-nex.de/",
-      "source": "http://www.wikidata.org/entity/Q140604305",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "8d69d0225589ffc6e1acb6bd",
-      "name": "RKeCom Services",
-      "website": "https://rkecom.in/",
-      "source": "http://www.wikidata.org/entity/Q140472966",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "9c254d73a8fa11a8bb8dffc2",
-      "name": "Q140591083",
-      "website": "https://novity.io/",
-      "source": "http://www.wikidata.org/entity/Q140591083",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "bfd9704106431124310d7c87",
-      "name": "Jaro",
-      "website": "https://jaro.co.il/",
-      "source": "http://www.wikidata.org/entity/Q140504270",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "3e643be277b608fa66360c4a",
-      "name": "Corteus",
-      "website": "https://corteus.com/",
-      "source": "http://www.wikidata.org/entity/Q140452188",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "93f9f577614b838db51b4f06",
-      "name": "orbt",
-      "website": "https://tryorbt.com/",
-      "source": "http://www.wikidata.org/entity/Q140554599",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "408bd4b9bb5ec4b98115745f",
-      "name": "Qubitech",
-      "website": "https://qubitech.ch/",
-      "source": "http://www.wikidata.org/entity/Q140586708",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "09864825ae936f536d2331f7",
-      "name": "Cortexum",
-      "website": "https://cortexum.ai/",
-      "source": "http://www.wikidata.org/entity/Q140589423",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "5dc9bc41c0af95d2849633fd",
-      "name": "Labterna",
-      "website": "https://labterna.com/",
-      "source": "http://www.wikidata.org/entity/Q140447575",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "73dcd4006e5e65975d0079d2",
-      "name": "speaking.app",
-      "website": "https://speaking.app/",
-      "source": "http://www.wikidata.org/entity/Q140450792",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "f64dfba5f2ec124a419cca78",
-      "name": "Ententra",
-      "website": "https://ententra.com/",
-      "source": "http://www.wikidata.org/entity/Q140456844",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
-    },
-    {
-      "id": "f80fc75e62cf671f6b46aac7",
-      "name": "Great Wave AI",
-      "website": "https://greatwave.ai/",
-      "source": "http://www.wikidata.org/entity/Q140465189",
-      "discovered_at": "2026-12-03T09:14:02+00:00",
-      "status": "needs_review"
     }
   ],
   "changes": [
+    {
+      "company_id": "minimax",
+      "document_id": "7d9c3ced7094d54ed326b19a",
+      "seen_at": "2026-12-16T18:08:22+00:00",
+      "old_hash": "32fe1d447da9312b3394bdf2",
+      "new_hash": "96ed3de4d644f250625be365"
+    },
+    {
+      "company_id": "elevenlabs",
+      "document_id": "e951fbeb2a3ffef45f79846a",
+      "seen_at": "2026-12-16T18:08:10+00:00",
+      "old_hash": "6e27c3989bf6b23387d8d34b",
+      "new_hash": "5fa143132056605f8724c2a0"
+    },
+    {
+      "company_id": "cerebras",
+      "document_id": "a4876fc6faa9fa6e7aaeb8ab",
+      "seen_at": "2026-12-16T18:08:03+00:00",
+      "old_hash": "9de9114d187e6b778e9ae62b",
+      "new_hash": "b688615818d23072efeb205c"
+    },
+    {
+      "company_id": "hugging-face",
+      "document_id": "0b0662a742faa617a0ce38c4",
+      "seen_at": "2026-12-16T18:07:47+00:00",
+      "old_hash": "0496ea0780577e2ac55bb10e",
+      "new_hash": "5ae334499adf3ca7e13de6b8"
+    },
+    {
+      "company_id": "hugging-face",
+      "document_id": "104f5989e8223bb56d075240",
+      "seen_at": "2026-12-16T18:07:46+00:00",
+      "old_hash": "0367c2d101a4ea9225cf5007",
+      "new_hash": "e9cd3ed48bda0764fc1b64c2"
+    },
+    {
+      "company_id": "hugging-face",
+      "document_id": "b1bd232257c7b2b0694ee463",
+      "seen_at": "2026-12-16T18:07:45+00:00",
+      "old_hash": "d889b0a01d635e855c7f4057",
+      "new_hash": "21e7f5216298bc7861a4d30a"
+    },
+    {
+      "company_id": "cohere",
+      "document_id": "1917b45d60c8b1fca75a3231",
+      "seen_at": "2026-12-16T18:07:43+00:00",
+      "old_hash": "9ed353ebb409f91ed366e7e9",
+      "new_hash": "cb8b7bdc56e0ad049fbd1f30"
+    },
+    {
+      "company_id": "cohere",
+      "document_id": "a39c71d22b062e4eb3cb5ebf",
+      "seen_at": "2026-12-16T18:07:41+00:00",
+      "old_hash": "67b3ae9788a1ea19c8ceb879",
+      "new_hash": "316d61538cc1b1ca5fb427cc"
+    },
+    {
+      "company_id": "anthropic",
+      "document_id": "56d51f6a228ac5d1d3291b6c",
+      "seen_at": "2026-12-16T18:07:34+00:00",
+      "old_hash": "6575306983d09b0ff3d43075",
+      "new_hash": "8d502688ec6a4f57f5810986"
+    },
+    {
+      "company_id": "anthropic",
+      "document_id": "75b51ef642299ee634dcc61a",
+      "seen_at": "2026-12-16T18:07:33+00:00",
+      "old_hash": "59de620dfa482006d21b8418",
+      "new_hash": "ebd4681b62ca65691704f107"
+    },
+    {
+      "company_id": "openai",
+      "document_id": "e83a5f4572556e362e7e7aba",
+      "seen_at": "2026-12-16T18:07:29+00:00",
+      "old_hash": "be231e8ece80b7eefe272277",
+      "new_hash": "7abc88c362188c888eb22ce0"
+    },
+    {
+      "company_id": "openai",
+      "document_id": "6ad5d9a979312a58212e18de",
+      "seen_at": "2026-12-16T18:07:28+00:00",
+      "old_hash": "f47f31370fdc6e81c88fd809",
+      "new_hash": "eced996590fb05560022cb43"
+    },
+    {
+      "company_id": "openai",
+      "document_id": "05fc5e95737840b008f4d731",
+      "seen_at": "2026-12-16T18:07:27+00:00",
+      "old_hash": "adee4e3251986bd07e92c811",
+      "new_hash": "8bca475cfa618c2f21d2c640"
+    },
     {
       "company_id": "fireworks",
       "document_id": "6d815ebd05b0dd6593e7bb30",
@@ -7646,97 +7737,6 @@
       "seen_at": "2026-12-07T20:53:17+00:00",
       "old_hash": null,
       "new_hash": "2abf668e66d39139a3d5550c"
-    },
-    {
-      "company_id": "cohere",
-      "document_id": "172d7cc2be6f5b0f2ee6beb1",
-      "seen_at": "2026-12-07T20:53:16+00:00",
-      "old_hash": "f966c6de7cc379e9477e3fee",
-      "new_hash": "b7b685c625812c9e54559f59"
-    },
-    {
-      "company_id": "anthropic",
-      "document_id": "75b51ef642299ee634dcc61a",
-      "seen_at": "2026-12-07T20:53:08+00:00",
-      "old_hash": "b29950affbf205e95f7c74a5",
-      "new_hash": "08dd9a0cac9292f8762040fb"
-    },
-    {
-      "company_id": "together",
-      "document_id": "47a04240ab4c8b479d8a5aec",
-      "seen_at": "2026-12-06T16:28:29+00:00",
-      "old_hash": "eb4c36998df7507d94584a9a",
-      "new_hash": "cf6bbf7042c9204cf5b25d9f"
-    },
-    {
-      "company_id": "together",
-      "document_id": "5c199917e779d01290d061fa",
-      "seen_at": "2026-12-06T16:28:28+00:00",
-      "old_hash": "cea10a9b8d1184ac34bc0522",
-      "new_hash": "31dba05ff5510178e49907db"
-    },
-    {
-      "company_id": "hugging-face",
-      "document_id": "0b0662a742faa617a0ce38c4",
-      "seen_at": "2026-12-06T16:28:22+00:00",
-      "old_hash": "7ccae4a794e7d5ab727ace1c",
-      "new_hash": "b93062bf7cb16b76dbf1cac8"
-    },
-    {
-      "company_id": "hugging-face",
-      "document_id": "104f5989e8223bb56d075240",
-      "seen_at": "2026-12-06T16:28:22+00:00",
-      "old_hash": "354f777f5385c09f058f31d0",
-      "new_hash": "d4cc25cc6a954b4ecd5252e6"
-    },
-    {
-      "company_id": "hugging-face",
-      "document_id": "b1bd232257c7b2b0694ee463",
-      "seen_at": "2026-12-06T16:28:20+00:00",
-      "old_hash": "30e74c868abb0ba077cd6969",
-      "new_hash": "ef5196f63b665955ecd6171a"
-    },
-    {
-      "company_id": "anthropic",
-      "document_id": "56d51f6a228ac5d1d3291b6c",
-      "seen_at": "2026-12-06T16:28:09+00:00",
-      "old_hash": "c8ff42a0ab8af780971e544f",
-      "new_hash": "2563ea060dc4c82be93c0b90"
-    },
-    {
-      "company_id": "anthropic",
-      "document_id": "75b51ef642299ee634dcc61a",
-      "seen_at": "2026-12-06T16:28:08+00:00",
-      "old_hash": "d6666a7721c769d187d549e7",
-      "new_hash": "b29950affbf205e95f7c74a5"
-    },
-    {
-      "company_id": "minimax",
-      "document_id": "7d9c3ced7094d54ed326b19a",
-      "seen_at": "2026-12-05T16:28:25+00:00",
-      "old_hash": "18135a257310b704f4a4a863",
-      "new_hash": "629db4a967dda64a2a628d5f"
-    },
-    {
-      "company_id": "elevenlabs",
-      "document_id": "b79d7ea09345488ee9cd6676",
-      "seen_at": "2026-12-05T16:28:14+00:00",
-      "old_hash": "16995d3dca03328279539cba",
-      "new_hash": "24ecc63729fa849a8ba2ebd9"
-    },
-    {
-      "company_id": "together",
-      "document_id": "47a04240ab4c8b479d8a5aec",
-      "seen_at": "2026-12-05T16:27:56+00:00",
-      "old_hash": "7e28317053976ba5c568f601",
-      "new_hash": "eb4c36998df7507d94584a9a"
-    },
-    {
-      "company_id": "together",
-      "document_id": "5c199917e779d01290d061fa",
-      "seen_at": "2026-12-05T16:27:55+00:00",
-      "old_hash": "57e43f2647ffd68d7be8ccc9",
-      "new_hash": "cea10a9b8d1184ac34bc0522"
     }
   ]
 }
