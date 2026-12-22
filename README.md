@@ -1,6 +1,6 @@
 # AI Company Radar — latest collection
 
-Generated: 2026-12-21T16:59:13+00:00
+Generated: 2026-12-22T15:08:44+00:00
 
 Companies: 16; successful sources this run: 48; failed sources: 2.
 
@@ -22,5 +22,5 @@ Download `index.html` and open it locally for the searchable dashboard. Full-tex
 | [OpenAI](https://openai.com/) | evidence_available | 3 |
 | [Perplexity](https://www.perplexity.ai/) | no_evidence | 0 |
 | [Runway](https://runwayml.com/) | evidence_available | 1 |
-| [Together AI](https://www.together.ai/) | evidence_available | 6 |
+| [Together AI](https://www.together.ai/) | evidence_available | 7 |
 | [Z.ai](https://z.ai/) | evidence_available | 2 |
