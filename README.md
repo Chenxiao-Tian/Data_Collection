@@ -1,6 +1,6 @@
 # AI Company Radar — latest collection
 
-Generated: 2026-12-29T15:53:25+00:00
+Generated: 2026-12-30T15:21:18+00:00
 
 Companies: 16; successful sources this run: 48; failed sources: 2.
 
