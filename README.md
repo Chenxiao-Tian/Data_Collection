@@ -1,8 +1,8 @@
 # AI Company Radar — latest collection
 
-Generated: 2027-01-01T15:55:54+00:00
+Generated: 2027-01-02T14:41:35+00:00
 
-Companies: 16; successful sources this run: 48; failed sources: 2.
+Companies: 16; successful sources this run: 47; failed sources: 2.
 
 Download `index.html` and open it locally for the searchable dashboard. Full-text API search: `ai-radar serve`. CSV/JSON contain source links and missing-field labels.
 
